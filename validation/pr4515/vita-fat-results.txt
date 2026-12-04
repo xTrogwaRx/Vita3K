@@ -1,0 +1,2738 @@
+GXM_DEPTH_PROBE version=2 title=ZWTEST001 size=64x64
+No expected hardware result is assumed.
+Samples x=4,12,20,28,36,44,52,60; rows at the same y values.
+Colors RGBA: red=probe passes, blue=reference remains.
+WBUFFER=disabled WCLAMP=disabled depth_write=disabled_for_probe
+DEVICE model=65536 firmware_result=00000000 firmware=3.74 version=03740000
+INIT_OK shader=libvita2d_texture_v_plus_clear_f matrix=column_major
+BEGIN 000 control_enabled_z025 viewport=on func=LESS ref=0.5
+POS0 -0.75 -0.75 -0.5 1
+POS1 0.75 -0.75 -0.5 1
+POS2 -0.75 0.75 -0.5 1
+COUNTS red=1128 blue=2968 other=0 fnv1a=38bf7e05
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff
+ROW y=20 0000ffff ff0000ff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 000
+BEGIN 001 control_enabled_z025 viewport=on func=GREATER ref=0.5
+POS0 -0.75 -0.75 -0.5 1
+POS1 0.75 -0.75 -0.5 1
+POS2 -0.75 0.75 -0.5 1
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 001
+BEGIN 002 control_enabled_z025 viewport=on func=LESS ref=0.5
+POS0 -0.375 -0.375 -0.25 0.5
+POS1 0.375 -0.375 -0.25 0.5
+POS2 -0.375 0.375 -0.25 0.5
+COUNTS red=1128 blue=2968 other=0 fnv1a=38bf7e05
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff
+ROW y=20 0000ffff ff0000ff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 002
+BEGIN 003 control_enabled_z025 viewport=on func=GREATER ref=0.5
+POS0 -0.375 -0.375 -0.25 0.5
+POS1 0.375 -0.375 -0.25 0.5
+POS2 -0.375 0.375 -0.25 0.5
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 003
+BEGIN 004 control_enabled_z025 viewport=on func=LESS ref=0.5
+POS0 -1.5 -1.5 -1 2
+POS1 1.5 -1.5 -1 2
+POS2 -1.5 1.5 -1 2
+COUNTS red=1128 blue=2968 other=0 fnv1a=38bf7e05
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff
+ROW y=20 0000ffff ff0000ff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 004
+BEGIN 005 control_enabled_z025 viewport=on func=GREATER ref=0.5
+POS0 -1.5 -1.5 -1 2
+POS1 1.5 -1.5 -1 2
+POS2 -1.5 1.5 -1 2
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 005
+BEGIN 006 control_enabled_z025 viewport=on func=LESS ref=0.5
+POS0 -3 -3 -2 4
+POS1 3 -3 -2 4
+POS2 -3 3 -2 4
+COUNTS red=1128 blue=2968 other=0 fnv1a=38bf7e05
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff
+ROW y=20 0000ffff ff0000ff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 006
+BEGIN 007 control_enabled_z025 viewport=on func=GREATER ref=0.5
+POS0 -3 -3 -2 4
+POS1 3 -3 -2 4
+POS2 -3 3 -2 4
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 007
+BEGIN 008 constant_z-0.25_w1 viewport=off func=ALWAYS ref=0.5
+POS0 -128 -128 -0.25 1
+POS1 512 -128 -0.25 1
+POS2 -128 512 -0.25 1
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 008
+BEGIN 009 constant_z-0.25_w1 viewport=off func=LESS ref=0
+POS0 -128 -128 -0.25 1
+POS1 512 -128 -0.25 1
+POS2 -128 512 -0.25 1
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 009
+BEGIN 010 constant_z-0.25_w1 viewport=off func=GREATER ref=0
+POS0 -128 -128 -0.25 1
+POS1 512 -128 -0.25 1
+POS2 -128 512 -0.25 1
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 010
+BEGIN 011 constant_z-0.25_w1 viewport=off func=LESS ref=0.25
+POS0 -128 -128 -0.25 1
+POS1 512 -128 -0.25 1
+POS2 -128 512 -0.25 1
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 011
+BEGIN 012 constant_z-0.25_w1 viewport=off func=GREATER ref=0.25
+POS0 -128 -128 -0.25 1
+POS1 512 -128 -0.25 1
+POS2 -128 512 -0.25 1
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 012
+BEGIN 013 constant_z-0.25_w1 viewport=off func=LESS ref=0.5
+POS0 -128 -128 -0.25 1
+POS1 512 -128 -0.25 1
+POS2 -128 512 -0.25 1
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 013
+BEGIN 014 constant_z-0.25_w1 viewport=off func=GREATER ref=0.5
+POS0 -128 -128 -0.25 1
+POS1 512 -128 -0.25 1
+POS2 -128 512 -0.25 1
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 014
+BEGIN 015 constant_z-0.25_w1 viewport=off func=LESS ref=0.75
+POS0 -128 -128 -0.25 1
+POS1 512 -128 -0.25 1
+POS2 -128 512 -0.25 1
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 015
+BEGIN 016 constant_z-0.25_w1 viewport=off func=GREATER ref=0.75
+POS0 -128 -128 -0.25 1
+POS1 512 -128 -0.25 1
+POS2 -128 512 -0.25 1
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 016
+BEGIN 017 constant_z-0.25_w1 viewport=off func=LESS ref=1
+POS0 -128 -128 -0.25 1
+POS1 512 -128 -0.25 1
+POS2 -128 512 -0.25 1
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 017
+BEGIN 018 constant_z-0.25_w1 viewport=off func=GREATER ref=1
+POS0 -128 -128 -0.25 1
+POS1 512 -128 -0.25 1
+POS2 -128 512 -0.25 1
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 018
+BEGIN 019 constant_z0.00_w1 viewport=off func=ALWAYS ref=0.5
+POS0 -128 -128 0 1
+POS1 512 -128 0 1
+POS2 -128 512 0 1
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 019
+BEGIN 020 constant_z0.00_w1 viewport=off func=LESS ref=0
+POS0 -128 -128 0 1
+POS1 512 -128 0 1
+POS2 -128 512 0 1
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 020
+BEGIN 021 constant_z0.00_w1 viewport=off func=GREATER ref=0
+POS0 -128 -128 0 1
+POS1 512 -128 0 1
+POS2 -128 512 0 1
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 021
+BEGIN 022 constant_z0.00_w1 viewport=off func=LESS ref=0.25
+POS0 -128 -128 0 1
+POS1 512 -128 0 1
+POS2 -128 512 0 1
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 022
+BEGIN 023 constant_z0.00_w1 viewport=off func=GREATER ref=0.25
+POS0 -128 -128 0 1
+POS1 512 -128 0 1
+POS2 -128 512 0 1
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 023
+BEGIN 024 constant_z0.00_w1 viewport=off func=LESS ref=0.5
+POS0 -128 -128 0 1
+POS1 512 -128 0 1
+POS2 -128 512 0 1
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 024
+BEGIN 025 constant_z0.00_w1 viewport=off func=GREATER ref=0.5
+POS0 -128 -128 0 1
+POS1 512 -128 0 1
+POS2 -128 512 0 1
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 025
+BEGIN 026 constant_z0.00_w1 viewport=off func=LESS ref=0.75
+POS0 -128 -128 0 1
+POS1 512 -128 0 1
+POS2 -128 512 0 1
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 026
+BEGIN 027 constant_z0.00_w1 viewport=off func=GREATER ref=0.75
+POS0 -128 -128 0 1
+POS1 512 -128 0 1
+POS2 -128 512 0 1
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 027
+BEGIN 028 constant_z0.00_w1 viewport=off func=LESS ref=1
+POS0 -128 -128 0 1
+POS1 512 -128 0 1
+POS2 -128 512 0 1
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 028
+BEGIN 029 constant_z0.00_w1 viewport=off func=GREATER ref=1
+POS0 -128 -128 0 1
+POS1 512 -128 0 1
+POS2 -128 512 0 1
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 029
+BEGIN 030 constant_z0.25_w1 viewport=off func=ALWAYS ref=0.5
+POS0 -128 -128 0.25 1
+POS1 512 -128 0.25 1
+POS2 -128 512 0.25 1
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 030
+BEGIN 031 constant_z0.25_w1 viewport=off func=LESS ref=0
+POS0 -128 -128 0.25 1
+POS1 512 -128 0.25 1
+POS2 -128 512 0.25 1
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 031
+BEGIN 032 constant_z0.25_w1 viewport=off func=GREATER ref=0
+POS0 -128 -128 0.25 1
+POS1 512 -128 0.25 1
+POS2 -128 512 0.25 1
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 032
+BEGIN 033 constant_z0.25_w1 viewport=off func=LESS ref=0.25
+POS0 -128 -128 0.25 1
+POS1 512 -128 0.25 1
+POS2 -128 512 0.25 1
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 033
+BEGIN 034 constant_z0.25_w1 viewport=off func=GREATER ref=0.25
+POS0 -128 -128 0.25 1
+POS1 512 -128 0.25 1
+POS2 -128 512 0.25 1
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 034
+BEGIN 035 constant_z0.25_w1 viewport=off func=LESS ref=0.5
+POS0 -128 -128 0.25 1
+POS1 512 -128 0.25 1
+POS2 -128 512 0.25 1
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 035
+BEGIN 036 constant_z0.25_w1 viewport=off func=GREATER ref=0.5
+POS0 -128 -128 0.25 1
+POS1 512 -128 0.25 1
+POS2 -128 512 0.25 1
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 036
+BEGIN 037 constant_z0.25_w1 viewport=off func=LESS ref=0.75
+POS0 -128 -128 0.25 1
+POS1 512 -128 0.25 1
+POS2 -128 512 0.25 1
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 037
+BEGIN 038 constant_z0.25_w1 viewport=off func=GREATER ref=0.75
+POS0 -128 -128 0.25 1
+POS1 512 -128 0.25 1
+POS2 -128 512 0.25 1
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 038
+BEGIN 039 constant_z0.25_w1 viewport=off func=LESS ref=1
+POS0 -128 -128 0.25 1
+POS1 512 -128 0.25 1
+POS2 -128 512 0.25 1
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 039
+BEGIN 040 constant_z0.25_w1 viewport=off func=GREATER ref=1
+POS0 -128 -128 0.25 1
+POS1 512 -128 0.25 1
+POS2 -128 512 0.25 1
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 040
+BEGIN 041 constant_z0.50_w1 viewport=off func=ALWAYS ref=0.5
+POS0 -128 -128 0.5 1
+POS1 512 -128 0.5 1
+POS2 -128 512 0.5 1
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 041
+BEGIN 042 constant_z0.50_w1 viewport=off func=LESS ref=0
+POS0 -128 -128 0.5 1
+POS1 512 -128 0.5 1
+POS2 -128 512 0.5 1
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 042
+BEGIN 043 constant_z0.50_w1 viewport=off func=GREATER ref=0
+POS0 -128 -128 0.5 1
+POS1 512 -128 0.5 1
+POS2 -128 512 0.5 1
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 043
+BEGIN 044 constant_z0.50_w1 viewport=off func=LESS ref=0.25
+POS0 -128 -128 0.5 1
+POS1 512 -128 0.5 1
+POS2 -128 512 0.5 1
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 044
+BEGIN 045 constant_z0.50_w1 viewport=off func=GREATER ref=0.25
+POS0 -128 -128 0.5 1
+POS1 512 -128 0.5 1
+POS2 -128 512 0.5 1
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 045
+BEGIN 046 constant_z0.50_w1 viewport=off func=LESS ref=0.5
+POS0 -128 -128 0.5 1
+POS1 512 -128 0.5 1
+POS2 -128 512 0.5 1
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 046
+BEGIN 047 constant_z0.50_w1 viewport=off func=GREATER ref=0.5
+POS0 -128 -128 0.5 1
+POS1 512 -128 0.5 1
+POS2 -128 512 0.5 1
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 047
+BEGIN 048 constant_z0.50_w1 viewport=off func=LESS ref=0.75
+POS0 -128 -128 0.5 1
+POS1 512 -128 0.5 1
+POS2 -128 512 0.5 1
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 048
+BEGIN 049 constant_z0.50_w1 viewport=off func=GREATER ref=0.75
+POS0 -128 -128 0.5 1
+POS1 512 -128 0.5 1
+POS2 -128 512 0.5 1
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 049
+BEGIN 050 constant_z0.50_w1 viewport=off func=LESS ref=1
+POS0 -128 -128 0.5 1
+POS1 512 -128 0.5 1
+POS2 -128 512 0.5 1
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 050
+BEGIN 051 constant_z0.50_w1 viewport=off func=GREATER ref=1
+POS0 -128 -128 0.5 1
+POS1 512 -128 0.5 1
+POS2 -128 512 0.5 1
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 051
+BEGIN 052 constant_z0.75_w1 viewport=off func=ALWAYS ref=0.5
+POS0 -128 -128 0.75 1
+POS1 512 -128 0.75 1
+POS2 -128 512 0.75 1
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 052
+BEGIN 053 constant_z0.75_w1 viewport=off func=LESS ref=0
+POS0 -128 -128 0.75 1
+POS1 512 -128 0.75 1
+POS2 -128 512 0.75 1
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 053
+BEGIN 054 constant_z0.75_w1 viewport=off func=GREATER ref=0
+POS0 -128 -128 0.75 1
+POS1 512 -128 0.75 1
+POS2 -128 512 0.75 1
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 054
+BEGIN 055 constant_z0.75_w1 viewport=off func=LESS ref=0.25
+POS0 -128 -128 0.75 1
+POS1 512 -128 0.75 1
+POS2 -128 512 0.75 1
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 055
+BEGIN 056 constant_z0.75_w1 viewport=off func=GREATER ref=0.25
+POS0 -128 -128 0.75 1
+POS1 512 -128 0.75 1
+POS2 -128 512 0.75 1
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 056
+BEGIN 057 constant_z0.75_w1 viewport=off func=LESS ref=0.5
+POS0 -128 -128 0.75 1
+POS1 512 -128 0.75 1
+POS2 -128 512 0.75 1
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 057
+BEGIN 058 constant_z0.75_w1 viewport=off func=GREATER ref=0.5
+POS0 -128 -128 0.75 1
+POS1 512 -128 0.75 1
+POS2 -128 512 0.75 1
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 058
+BEGIN 059 constant_z0.75_w1 viewport=off func=LESS ref=0.75
+POS0 -128 -128 0.75 1
+POS1 512 -128 0.75 1
+POS2 -128 512 0.75 1
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 059
+BEGIN 060 constant_z0.75_w1 viewport=off func=GREATER ref=0.75
+POS0 -128 -128 0.75 1
+POS1 512 -128 0.75 1
+POS2 -128 512 0.75 1
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 060
+BEGIN 061 constant_z0.75_w1 viewport=off func=LESS ref=1
+POS0 -128 -128 0.75 1
+POS1 512 -128 0.75 1
+POS2 -128 512 0.75 1
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 061
+BEGIN 062 constant_z0.75_w1 viewport=off func=GREATER ref=1
+POS0 -128 -128 0.75 1
+POS1 512 -128 0.75 1
+POS2 -128 512 0.75 1
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 062
+BEGIN 063 constant_z1.00_w1 viewport=off func=ALWAYS ref=0.5
+POS0 -128 -128 1 1
+POS1 512 -128 1 1
+POS2 -128 512 1 1
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 063
+BEGIN 064 constant_z1.00_w1 viewport=off func=LESS ref=0
+POS0 -128 -128 1 1
+POS1 512 -128 1 1
+POS2 -128 512 1 1
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 064
+BEGIN 065 constant_z1.00_w1 viewport=off func=GREATER ref=0
+POS0 -128 -128 1 1
+POS1 512 -128 1 1
+POS2 -128 512 1 1
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 065
+BEGIN 066 constant_z1.00_w1 viewport=off func=LESS ref=0.25
+POS0 -128 -128 1 1
+POS1 512 -128 1 1
+POS2 -128 512 1 1
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 066
+BEGIN 067 constant_z1.00_w1 viewport=off func=GREATER ref=0.25
+POS0 -128 -128 1 1
+POS1 512 -128 1 1
+POS2 -128 512 1 1
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 067
+BEGIN 068 constant_z1.00_w1 viewport=off func=LESS ref=0.5
+POS0 -128 -128 1 1
+POS1 512 -128 1 1
+POS2 -128 512 1 1
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 068
+BEGIN 069 constant_z1.00_w1 viewport=off func=GREATER ref=0.5
+POS0 -128 -128 1 1
+POS1 512 -128 1 1
+POS2 -128 512 1 1
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 069
+BEGIN 070 constant_z1.00_w1 viewport=off func=LESS ref=0.75
+POS0 -128 -128 1 1
+POS1 512 -128 1 1
+POS2 -128 512 1 1
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 070
+BEGIN 071 constant_z1.00_w1 viewport=off func=GREATER ref=0.75
+POS0 -128 -128 1 1
+POS1 512 -128 1 1
+POS2 -128 512 1 1
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 071
+BEGIN 072 constant_z1.00_w1 viewport=off func=LESS ref=1
+POS0 -128 -128 1 1
+POS1 512 -128 1 1
+POS2 -128 512 1 1
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 072
+BEGIN 073 constant_z1.00_w1 viewport=off func=GREATER ref=1
+POS0 -128 -128 1 1
+POS1 512 -128 1 1
+POS2 -128 512 1 1
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 073
+BEGIN 074 constant_z1.25_w1 viewport=off func=ALWAYS ref=0.5
+POS0 -128 -128 1.25 1
+POS1 512 -128 1.25 1
+POS2 -128 512 1.25 1
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 074
+BEGIN 075 constant_z1.25_w1 viewport=off func=LESS ref=0
+POS0 -128 -128 1.25 1
+POS1 512 -128 1.25 1
+POS2 -128 512 1.25 1
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 075
+BEGIN 076 constant_z1.25_w1 viewport=off func=GREATER ref=0
+POS0 -128 -128 1.25 1
+POS1 512 -128 1.25 1
+POS2 -128 512 1.25 1
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 076
+BEGIN 077 constant_z1.25_w1 viewport=off func=LESS ref=0.25
+POS0 -128 -128 1.25 1
+POS1 512 -128 1.25 1
+POS2 -128 512 1.25 1
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 077
+BEGIN 078 constant_z1.25_w1 viewport=off func=GREATER ref=0.25
+POS0 -128 -128 1.25 1
+POS1 512 -128 1.25 1
+POS2 -128 512 1.25 1
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 078
+BEGIN 079 constant_z1.25_w1 viewport=off func=LESS ref=0.5
+POS0 -128 -128 1.25 1
+POS1 512 -128 1.25 1
+POS2 -128 512 1.25 1
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 079
+BEGIN 080 constant_z1.25_w1 viewport=off func=GREATER ref=0.5
+POS0 -128 -128 1.25 1
+POS1 512 -128 1.25 1
+POS2 -128 512 1.25 1
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 080
+BEGIN 081 constant_z1.25_w1 viewport=off func=LESS ref=0.75
+POS0 -128 -128 1.25 1
+POS1 512 -128 1.25 1
+POS2 -128 512 1.25 1
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 081
+BEGIN 082 constant_z1.25_w1 viewport=off func=GREATER ref=0.75
+POS0 -128 -128 1.25 1
+POS1 512 -128 1.25 1
+POS2 -128 512 1.25 1
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 082
+BEGIN 083 constant_z1.25_w1 viewport=off func=LESS ref=1
+POS0 -128 -128 1.25 1
+POS1 512 -128 1.25 1
+POS2 -128 512 1.25 1
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 083
+BEGIN 084 constant_z1.25_w1 viewport=off func=GREATER ref=1
+POS0 -128 -128 1.25 1
+POS1 512 -128 1.25 1
+POS2 -128 512 1.25 1
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 084
+BEGIN 085 constant_z0.25_w0.50 viewport=off func=ALWAYS ref=0.5
+POS0 -128 -128 0.25 0.5
+POS1 512 -128 0.25 0.5
+POS2 -128 512 0.25 0.5
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 085
+BEGIN 086 constant_z0.25_w0.50 viewport=off func=LESS ref=0
+POS0 -128 -128 0.25 0.5
+POS1 512 -128 0.25 0.5
+POS2 -128 512 0.25 0.5
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 086
+BEGIN 087 constant_z0.25_w0.50 viewport=off func=GREATER ref=0
+POS0 -128 -128 0.25 0.5
+POS1 512 -128 0.25 0.5
+POS2 -128 512 0.25 0.5
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 087
+BEGIN 088 constant_z0.25_w0.50 viewport=off func=LESS ref=0.25
+POS0 -128 -128 0.25 0.5
+POS1 512 -128 0.25 0.5
+POS2 -128 512 0.25 0.5
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 088
+BEGIN 089 constant_z0.25_w0.50 viewport=off func=GREATER ref=0.25
+POS0 -128 -128 0.25 0.5
+POS1 512 -128 0.25 0.5
+POS2 -128 512 0.25 0.5
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 089
+BEGIN 090 constant_z0.25_w0.50 viewport=off func=LESS ref=0.5
+POS0 -128 -128 0.25 0.5
+POS1 512 -128 0.25 0.5
+POS2 -128 512 0.25 0.5
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 090
+BEGIN 091 constant_z0.25_w0.50 viewport=off func=GREATER ref=0.5
+POS0 -128 -128 0.25 0.5
+POS1 512 -128 0.25 0.5
+POS2 -128 512 0.25 0.5
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 091
+BEGIN 092 constant_z0.25_w0.50 viewport=off func=LESS ref=0.75
+POS0 -128 -128 0.25 0.5
+POS1 512 -128 0.25 0.5
+POS2 -128 512 0.25 0.5
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 092
+BEGIN 093 constant_z0.25_w0.50 viewport=off func=GREATER ref=0.75
+POS0 -128 -128 0.25 0.5
+POS1 512 -128 0.25 0.5
+POS2 -128 512 0.25 0.5
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 093
+BEGIN 094 constant_z0.25_w0.50 viewport=off func=LESS ref=1
+POS0 -128 -128 0.25 0.5
+POS1 512 -128 0.25 0.5
+POS2 -128 512 0.25 0.5
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 094
+BEGIN 095 constant_z0.25_w0.50 viewport=off func=GREATER ref=1
+POS0 -128 -128 0.25 0.5
+POS1 512 -128 0.25 0.5
+POS2 -128 512 0.25 0.5
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 095
+BEGIN 096 constant_z0.75_w0.50 viewport=off func=ALWAYS ref=0.5
+POS0 -128 -128 0.75 0.5
+POS1 512 -128 0.75 0.5
+POS2 -128 512 0.75 0.5
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 096
+BEGIN 097 constant_z0.75_w0.50 viewport=off func=LESS ref=0
+POS0 -128 -128 0.75 0.5
+POS1 512 -128 0.75 0.5
+POS2 -128 512 0.75 0.5
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 097
+BEGIN 098 constant_z0.75_w0.50 viewport=off func=GREATER ref=0
+POS0 -128 -128 0.75 0.5
+POS1 512 -128 0.75 0.5
+POS2 -128 512 0.75 0.5
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 098
+BEGIN 099 constant_z0.75_w0.50 viewport=off func=LESS ref=0.25
+POS0 -128 -128 0.75 0.5
+POS1 512 -128 0.75 0.5
+POS2 -128 512 0.75 0.5
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 099
+BEGIN 100 constant_z0.75_w0.50 viewport=off func=GREATER ref=0.25
+POS0 -128 -128 0.75 0.5
+POS1 512 -128 0.75 0.5
+POS2 -128 512 0.75 0.5
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 100
+BEGIN 101 constant_z0.75_w0.50 viewport=off func=LESS ref=0.5
+POS0 -128 -128 0.75 0.5
+POS1 512 -128 0.75 0.5
+POS2 -128 512 0.75 0.5
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 101
+BEGIN 102 constant_z0.75_w0.50 viewport=off func=GREATER ref=0.5
+POS0 -128 -128 0.75 0.5
+POS1 512 -128 0.75 0.5
+POS2 -128 512 0.75 0.5
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 102
+BEGIN 103 constant_z0.75_w0.50 viewport=off func=LESS ref=0.75
+POS0 -128 -128 0.75 0.5
+POS1 512 -128 0.75 0.5
+POS2 -128 512 0.75 0.5
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 103
+BEGIN 104 constant_z0.75_w0.50 viewport=off func=GREATER ref=0.75
+POS0 -128 -128 0.75 0.5
+POS1 512 -128 0.75 0.5
+POS2 -128 512 0.75 0.5
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 104
+BEGIN 105 constant_z0.75_w0.50 viewport=off func=LESS ref=1
+POS0 -128 -128 0.75 0.5
+POS1 512 -128 0.75 0.5
+POS2 -128 512 0.75 0.5
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 105
+BEGIN 106 constant_z0.75_w0.50 viewport=off func=GREATER ref=1
+POS0 -128 -128 0.75 0.5
+POS1 512 -128 0.75 0.5
+POS2 -128 512 0.75 0.5
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 106
+BEGIN 107 constant_z0.25_w2.00 viewport=off func=ALWAYS ref=0.5
+POS0 -128 -128 0.25 2
+POS1 512 -128 0.25 2
+POS2 -128 512 0.25 2
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 107
+BEGIN 108 constant_z0.25_w2.00 viewport=off func=LESS ref=0
+POS0 -128 -128 0.25 2
+POS1 512 -128 0.25 2
+POS2 -128 512 0.25 2
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 108
+BEGIN 109 constant_z0.25_w2.00 viewport=off func=GREATER ref=0
+POS0 -128 -128 0.25 2
+POS1 512 -128 0.25 2
+POS2 -128 512 0.25 2
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 109
+BEGIN 110 constant_z0.25_w2.00 viewport=off func=LESS ref=0.25
+POS0 -128 -128 0.25 2
+POS1 512 -128 0.25 2
+POS2 -128 512 0.25 2
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 110
+BEGIN 111 constant_z0.25_w2.00 viewport=off func=GREATER ref=0.25
+POS0 -128 -128 0.25 2
+POS1 512 -128 0.25 2
+POS2 -128 512 0.25 2
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 111
+BEGIN 112 constant_z0.25_w2.00 viewport=off func=LESS ref=0.5
+POS0 -128 -128 0.25 2
+POS1 512 -128 0.25 2
+POS2 -128 512 0.25 2
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 112
+BEGIN 113 constant_z0.25_w2.00 viewport=off func=GREATER ref=0.5
+POS0 -128 -128 0.25 2
+POS1 512 -128 0.25 2
+POS2 -128 512 0.25 2
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 113
+BEGIN 114 constant_z0.25_w2.00 viewport=off func=LESS ref=0.75
+POS0 -128 -128 0.25 2
+POS1 512 -128 0.25 2
+POS2 -128 512 0.25 2
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 114
+BEGIN 115 constant_z0.25_w2.00 viewport=off func=GREATER ref=0.75
+POS0 -128 -128 0.25 2
+POS1 512 -128 0.25 2
+POS2 -128 512 0.25 2
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 115
+BEGIN 116 constant_z0.25_w2.00 viewport=off func=LESS ref=1
+POS0 -128 -128 0.25 2
+POS1 512 -128 0.25 2
+POS2 -128 512 0.25 2
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 116
+BEGIN 117 constant_z0.25_w2.00 viewport=off func=GREATER ref=1
+POS0 -128 -128 0.25 2
+POS1 512 -128 0.25 2
+POS2 -128 512 0.25 2
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 117
+BEGIN 118 constant_z0.75_w2.00 viewport=off func=ALWAYS ref=0.5
+POS0 -128 -128 0.75 2
+POS1 512 -128 0.75 2
+POS2 -128 512 0.75 2
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 118
+BEGIN 119 constant_z0.75_w2.00 viewport=off func=LESS ref=0
+POS0 -128 -128 0.75 2
+POS1 512 -128 0.75 2
+POS2 -128 512 0.75 2
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 119
+BEGIN 120 constant_z0.75_w2.00 viewport=off func=GREATER ref=0
+POS0 -128 -128 0.75 2
+POS1 512 -128 0.75 2
+POS2 -128 512 0.75 2
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 120
+BEGIN 121 constant_z0.75_w2.00 viewport=off func=LESS ref=0.25
+POS0 -128 -128 0.75 2
+POS1 512 -128 0.75 2
+POS2 -128 512 0.75 2
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 121
+BEGIN 122 constant_z0.75_w2.00 viewport=off func=GREATER ref=0.25
+POS0 -128 -128 0.75 2
+POS1 512 -128 0.75 2
+POS2 -128 512 0.75 2
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 122
+BEGIN 123 constant_z0.75_w2.00 viewport=off func=LESS ref=0.5
+POS0 -128 -128 0.75 2
+POS1 512 -128 0.75 2
+POS2 -128 512 0.75 2
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 123
+BEGIN 124 constant_z0.75_w2.00 viewport=off func=GREATER ref=0.5
+POS0 -128 -128 0.75 2
+POS1 512 -128 0.75 2
+POS2 -128 512 0.75 2
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 124
+BEGIN 125 constant_z0.75_w2.00 viewport=off func=LESS ref=0.75
+POS0 -128 -128 0.75 2
+POS1 512 -128 0.75 2
+POS2 -128 512 0.75 2
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 125
+BEGIN 126 constant_z0.75_w2.00 viewport=off func=GREATER ref=0.75
+POS0 -128 -128 0.75 2
+POS1 512 -128 0.75 2
+POS2 -128 512 0.75 2
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 126
+BEGIN 127 constant_z0.75_w2.00 viewport=off func=LESS ref=1
+POS0 -128 -128 0.75 2
+POS1 512 -128 0.75 2
+POS2 -128 512 0.75 2
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 127
+BEGIN 128 constant_z0.75_w2.00 viewport=off func=GREATER ref=1
+POS0 -128 -128 0.75 2
+POS1 512 -128 0.75 2
+POS2 -128 512 0.75 2
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 128
+BEGIN 129 constant_z0.25_w4.00 viewport=off func=ALWAYS ref=0.5
+POS0 -128 -128 0.25 4
+POS1 512 -128 0.25 4
+POS2 -128 512 0.25 4
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 129
+BEGIN 130 constant_z0.25_w4.00 viewport=off func=LESS ref=0
+POS0 -128 -128 0.25 4
+POS1 512 -128 0.25 4
+POS2 -128 512 0.25 4
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 130
+BEGIN 131 constant_z0.25_w4.00 viewport=off func=GREATER ref=0
+POS0 -128 -128 0.25 4
+POS1 512 -128 0.25 4
+POS2 -128 512 0.25 4
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 131
+BEGIN 132 constant_z0.25_w4.00 viewport=off func=LESS ref=0.25
+POS0 -128 -128 0.25 4
+POS1 512 -128 0.25 4
+POS2 -128 512 0.25 4
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 132
+BEGIN 133 constant_z0.25_w4.00 viewport=off func=GREATER ref=0.25
+POS0 -128 -128 0.25 4
+POS1 512 -128 0.25 4
+POS2 -128 512 0.25 4
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 133
+BEGIN 134 constant_z0.25_w4.00 viewport=off func=LESS ref=0.5
+POS0 -128 -128 0.25 4
+POS1 512 -128 0.25 4
+POS2 -128 512 0.25 4
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 134
+BEGIN 135 constant_z0.25_w4.00 viewport=off func=GREATER ref=0.5
+POS0 -128 -128 0.25 4
+POS1 512 -128 0.25 4
+POS2 -128 512 0.25 4
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 135
+BEGIN 136 constant_z0.25_w4.00 viewport=off func=LESS ref=0.75
+POS0 -128 -128 0.25 4
+POS1 512 -128 0.25 4
+POS2 -128 512 0.25 4
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 136
+BEGIN 137 constant_z0.25_w4.00 viewport=off func=GREATER ref=0.75
+POS0 -128 -128 0.25 4
+POS1 512 -128 0.25 4
+POS2 -128 512 0.25 4
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 137
+BEGIN 138 constant_z0.25_w4.00 viewport=off func=LESS ref=1
+POS0 -128 -128 0.25 4
+POS1 512 -128 0.25 4
+POS2 -128 512 0.25 4
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 138
+BEGIN 139 constant_z0.25_w4.00 viewport=off func=GREATER ref=1
+POS0 -128 -128 0.25 4
+POS1 512 -128 0.25 4
+POS2 -128 512 0.25 4
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 139
+BEGIN 140 constant_z0.75_w4.00 viewport=off func=ALWAYS ref=0.5
+POS0 -128 -128 0.75 4
+POS1 512 -128 0.75 4
+POS2 -128 512 0.75 4
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 140
+BEGIN 141 constant_z0.75_w4.00 viewport=off func=LESS ref=0
+POS0 -128 -128 0.75 4
+POS1 512 -128 0.75 4
+POS2 -128 512 0.75 4
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 141
+BEGIN 142 constant_z0.75_w4.00 viewport=off func=GREATER ref=0
+POS0 -128 -128 0.75 4
+POS1 512 -128 0.75 4
+POS2 -128 512 0.75 4
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 142
+BEGIN 143 constant_z0.75_w4.00 viewport=off func=LESS ref=0.25
+POS0 -128 -128 0.75 4
+POS1 512 -128 0.75 4
+POS2 -128 512 0.75 4
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 143
+BEGIN 144 constant_z0.75_w4.00 viewport=off func=GREATER ref=0.25
+POS0 -128 -128 0.75 4
+POS1 512 -128 0.75 4
+POS2 -128 512 0.75 4
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 144
+BEGIN 145 constant_z0.75_w4.00 viewport=off func=LESS ref=0.5
+POS0 -128 -128 0.75 4
+POS1 512 -128 0.75 4
+POS2 -128 512 0.75 4
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 145
+BEGIN 146 constant_z0.75_w4.00 viewport=off func=GREATER ref=0.5
+POS0 -128 -128 0.75 4
+POS1 512 -128 0.75 4
+POS2 -128 512 0.75 4
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 146
+BEGIN 147 constant_z0.75_w4.00 viewport=off func=LESS ref=0.75
+POS0 -128 -128 0.75 4
+POS1 512 -128 0.75 4
+POS2 -128 512 0.75 4
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 147
+BEGIN 148 constant_z0.75_w4.00 viewport=off func=GREATER ref=0.75
+POS0 -128 -128 0.75 4
+POS1 512 -128 0.75 4
+POS2 -128 512 0.75 4
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 148
+BEGIN 149 constant_z0.75_w4.00 viewport=off func=LESS ref=1
+POS0 -128 -128 0.75 4
+POS1 512 -128 0.75 4
+POS2 -128 512 0.75 4
+COUNTS red=4096 blue=0 other=0 fnv1a=c40abdc5
+ROW y=04 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=12 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=20 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=28 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=36 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=44 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=52 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+ROW y=60 ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff
+END 149
+BEGIN 150 constant_z0.75_w4.00 viewport=off func=GREATER ref=1
+POS0 -128 -128 0.75 4
+POS1 512 -128 0.75 4
+POS2 -128 512 0.75 4
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 150
+BEGIN 151 vary_w_constant_z viewport=off func=ALWAYS ref=0.5
+POS0 8 8 0.25 0.5
+POS1 56 8 0.25 1
+POS2 8 56 0.25 2
+COUNTS red=1128 blue=2968 other=0 fnv1a=38bf7e05
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff
+ROW y=20 0000ffff ff0000ff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 151
+BEGIN 152 vary_w_constant_z viewport=off func=LESS ref=0
+POS0 8 8 0.25 0.5
+POS1 56 8 0.25 1
+POS2 8 56 0.25 2
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 152
+BEGIN 153 vary_w_constant_z viewport=off func=GREATER ref=0
+POS0 8 8 0.25 0.5
+POS1 56 8 0.25 1
+POS2 8 56 0.25 2
+COUNTS red=1128 blue=2968 other=0 fnv1a=38bf7e05
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff
+ROW y=20 0000ffff ff0000ff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 153
+BEGIN 154 vary_w_constant_z viewport=off func=LESS ref=0.25
+POS0 8 8 0.25 0.5
+POS1 56 8 0.25 1
+POS2 8 56 0.25 2
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 154
+BEGIN 155 vary_w_constant_z viewport=off func=GREATER ref=0.25
+POS0 8 8 0.25 0.5
+POS1 56 8 0.25 1
+POS2 8 56 0.25 2
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 155
+BEGIN 156 vary_w_constant_z viewport=off func=LESS ref=0.5
+POS0 8 8 0.25 0.5
+POS1 56 8 0.25 1
+POS2 8 56 0.25 2
+COUNTS red=1128 blue=2968 other=0 fnv1a=38bf7e05
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff
+ROW y=20 0000ffff ff0000ff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 156
+BEGIN 157 vary_w_constant_z viewport=off func=GREATER ref=0.5
+POS0 8 8 0.25 0.5
+POS1 56 8 0.25 1
+POS2 8 56 0.25 2
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 157
+BEGIN 158 vary_w_constant_z viewport=off func=LESS ref=0.75
+POS0 8 8 0.25 0.5
+POS1 56 8 0.25 1
+POS2 8 56 0.25 2
+COUNTS red=1128 blue=2968 other=0 fnv1a=38bf7e05
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff
+ROW y=20 0000ffff ff0000ff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 158
+BEGIN 159 vary_w_constant_z viewport=off func=GREATER ref=0.75
+POS0 8 8 0.25 0.5
+POS1 56 8 0.25 1
+POS2 8 56 0.25 2
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 159
+BEGIN 160 vary_w_constant_z viewport=off func=LESS ref=1
+POS0 8 8 0.25 0.5
+POS1 56 8 0.25 1
+POS2 8 56 0.25 2
+COUNTS red=1128 blue=2968 other=0 fnv1a=38bf7e05
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff
+ROW y=20 0000ffff ff0000ff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 160
+BEGIN 161 vary_w_constant_z viewport=off func=GREATER ref=1
+POS0 8 8 0.25 0.5
+POS1 56 8 0.25 1
+POS2 8 56 0.25 2
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 161
+BEGIN 162 vary_z_and_w viewport=off func=ALWAYS ref=0.5
+POS0 8 8 0.100000001 0.5
+POS1 56 8 0.5 1
+POS2 8 56 0.899999976 2
+COUNTS red=1128 blue=2968 other=0 fnv1a=38bf7e05
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff
+ROW y=20 0000ffff ff0000ff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 162
+BEGIN 163 vary_z_and_w viewport=off func=LESS ref=0
+POS0 8 8 0.100000001 0.5
+POS1 56 8 0.5 1
+POS2 8 56 0.899999976 2
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 163
+BEGIN 164 vary_z_and_w viewport=off func=GREATER ref=0
+POS0 8 8 0.100000001 0.5
+POS1 56 8 0.5 1
+POS2 8 56 0.899999976 2
+COUNTS red=1128 blue=2968 other=0 fnv1a=38bf7e05
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff
+ROW y=20 0000ffff ff0000ff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 164
+BEGIN 165 vary_z_and_w viewport=off func=LESS ref=0.25
+POS0 8 8 0.100000001 0.5
+POS1 56 8 0.5 1
+POS2 8 56 0.899999976 2
+COUNTS red=81 blue=4015 other=0 fnv1a=a69a8e6d
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 165
+BEGIN 166 vary_z_and_w viewport=off func=GREATER ref=0.25
+POS0 8 8 0.100000001 0.5
+POS1 56 8 0.5 1
+POS2 8 56 0.899999976 2
+COUNTS red=1047 blue=3049 other=0 fnv1a=7abc655d
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff ff0000ff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff
+ROW y=20 0000ffff ff0000ff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 166
+BEGIN 167 vary_z_and_w viewport=off func=LESS ref=0.5
+POS0 8 8 0.100000001 0.5
+POS1 56 8 0.5 1
+POS2 8 56 0.899999976 2
+COUNTS red=576 blue=3520 other=0 fnv1a=835bc3c5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff
+ROW y=20 0000ffff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 167
+BEGIN 168 vary_z_and_w viewport=off func=GREATER ref=0.5
+POS0 8 8 0.100000001 0.5
+POS1 56 8 0.5 1
+POS2 8 56 0.899999976 2
+COUNTS red=552 blue=3544 other=0 fnv1a=c29fe605
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff ff0000ff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 168
+BEGIN 169 vary_z_and_w viewport=off func=LESS ref=0.75
+POS0 8 8 0.100000001 0.5
+POS1 56 8 0.5 1
+POS2 8 56 0.899999976 2
+COUNTS red=1056 blue=3040 other=0 fnv1a=858a50c5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff
+ROW y=20 0000ffff ff0000ff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 169
+BEGIN 170 vary_z_and_w viewport=off func=GREATER ref=0.75
+POS0 8 8 0.100000001 0.5
+POS1 56 8 0.5 1
+POS2 8 56 0.899999976 2
+COUNTS red=72 blue=4024 other=0 fnv1a=a1d99305
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 170
+BEGIN 171 vary_z_and_w viewport=off func=LESS ref=1
+POS0 8 8 0.100000001 0.5
+POS1 56 8 0.5 1
+POS2 8 56 0.899999976 2
+COUNTS red=1128 blue=2968 other=0 fnv1a=38bf7e05
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff
+ROW y=20 0000ffff ff0000ff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 171
+BEGIN 172 vary_z_and_w viewport=off func=GREATER ref=1
+POS0 8 8 0.100000001 0.5
+POS1 56 8 0.5 1
+POS2 8 56 0.899999976 2
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 172
+BEGIN 173 cross_range_w1 viewport=off func=ALWAYS ref=0.5
+POS0 8 8 -0.5 1
+POS1 56 8 1.5 1
+POS2 8 56 0.5 1
+COUNTS red=1128 blue=2968 other=0 fnv1a=38bf7e05
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff
+ROW y=20 0000ffff ff0000ff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 173
+BEGIN 174 cross_range_w1 viewport=off func=LESS ref=0
+POS0 8 8 -0.5 1
+POS1 56 8 1.5 1
+POS2 8 56 0.5 1
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 174
+BEGIN 175 cross_range_w1 viewport=off func=GREATER ref=0
+POS0 8 8 -0.5 1
+POS1 56 8 1.5 1
+POS2 8 56 0.5 1
+COUNTS red=1128 blue=2968 other=0 fnv1a=38bf7e05
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff
+ROW y=20 0000ffff ff0000ff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 175
+BEGIN 176 cross_range_w1 viewport=off func=LESS ref=0.25
+POS0 8 8 -0.5 1
+POS1 56 8 1.5 1
+POS2 8 56 0.5 1
+COUNTS red=92 blue=4004 other=0 fnv1a=b95f0a25
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 176
+BEGIN 177 cross_range_w1 viewport=off func=GREATER ref=0.25
+POS0 8 8 -0.5 1
+POS1 56 8 1.5 1
+POS2 8 56 0.5 1
+COUNTS red=1028 blue=3068 other=0 fnv1a=1d5b1665
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff ff0000ff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff
+ROW y=20 0000ffff ff0000ff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 177
+BEGIN 178 cross_range_w1 viewport=off func=LESS ref=0.5
+POS0 8 8 -0.5 1
+POS1 56 8 1.5 1
+POS2 8 56 0.5 1
+COUNTS red=384 blue=3712 other=0 fnv1a=ebf265c5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 178
+BEGIN 179 cross_range_w1 viewport=off func=GREATER ref=0.5
+POS0 8 8 -0.5 1
+POS1 56 8 1.5 1
+POS2 8 56 0.5 1
+COUNTS red=736 blue=3360 other=0 fnv1a=ec8522c5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 179
+BEGIN 180 cross_range_w1 viewport=off func=LESS ref=0.75
+POS0 8 8 -0.5 1
+POS1 56 8 1.5 1
+POS2 8 56 0.5 1
+COUNTS red=712 blue=3384 other=0 fnv1a=5d47a705
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 180
+BEGIN 181 cross_range_w1 viewport=off func=GREATER ref=0.75
+POS0 8 8 -0.5 1
+POS1 56 8 1.5 1
+POS2 8 56 0.5 1
+COUNTS red=408 blue=3688 other=0 fnv1a=37018f85
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff ff0000ff ff0000ff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 181
+BEGIN 182 cross_range_w1 viewport=off func=LESS ref=1
+POS0 8 8 -0.5 1
+POS1 56 8 1.5 1
+POS2 8 56 0.5 1
+COUNTS red=952 blue=3144 other=0 fnv1a=e294cc85
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff ff0000ff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 182
+BEGIN 183 cross_range_w1 viewport=off func=GREATER ref=1
+POS0 8 8 -0.5 1
+POS1 56 8 1.5 1
+POS2 8 56 0.5 1
+COUNTS red=176 blue=3920 other=0 fnv1a=a5230345
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff ff0000ff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff ff0000ff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 183
+BEGIN 184 cross_range_vary_w viewport=off func=ALWAYS ref=0.5
+POS0 8 8 -0.5 0.5
+POS1 56 8 1.5 1
+POS2 8 56 0.5 2
+COUNTS red=1128 blue=2968 other=0 fnv1a=38bf7e05
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff
+ROW y=20 0000ffff ff0000ff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 184
+BEGIN 185 cross_range_vary_w viewport=off func=LESS ref=0
+POS0 8 8 -0.5 0.5
+POS1 56 8 1.5 1
+POS2 8 56 0.5 2
+COUNTS red=0 blue=4096 other=0 fnv1a=bdf93dc5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 185
+BEGIN 186 cross_range_vary_w viewport=off func=GREATER ref=0
+POS0 8 8 -0.5 0.5
+POS1 56 8 1.5 1
+POS2 8 56 0.5 2
+COUNTS red=1128 blue=2968 other=0 fnv1a=38bf7e05
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff ff0000ff ff0000ff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff
+ROW y=20 0000ffff ff0000ff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 186
+BEGIN 187 cross_range_vary_w viewport=off func=LESS ref=0.25
+POS0 8 8 -0.5 0.5
+POS1 56 8 1.5 1
+POS2 8 56 0.5 2
+COUNTS red=92 blue=4004 other=0 fnv1a=b95f0a25
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 187
+BEGIN 188 cross_range_vary_w viewport=off func=GREATER ref=0.25
+POS0 8 8 -0.5 0.5
+POS1 56 8 1.5 1
+POS2 8 56 0.5 2
+COUNTS red=1028 blue=3068 other=0 fnv1a=1d5b1665
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff ff0000ff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff
+ROW y=20 0000ffff ff0000ff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 188
+BEGIN 189 cross_range_vary_w viewport=off func=LESS ref=0.5
+POS0 8 8 -0.5 0.5
+POS1 56 8 1.5 1
+POS2 8 56 0.5 2
+COUNTS red=384 blue=3712 other=0 fnv1a=ebf265c5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 189
+BEGIN 190 cross_range_vary_w viewport=off func=GREATER ref=0.5
+POS0 8 8 -0.5 0.5
+POS1 56 8 1.5 1
+POS2 8 56 0.5 2
+COUNTS red=736 blue=3360 other=0 fnv1a=ec8522c5
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 190
+BEGIN 191 cross_range_vary_w viewport=off func=LESS ref=0.75
+POS0 8 8 -0.5 0.5
+POS1 56 8 1.5 1
+POS2 8 56 0.5 2
+COUNTS red=712 blue=3384 other=0 fnv1a=5d47a705
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 191
+BEGIN 192 cross_range_vary_w viewport=off func=GREATER ref=0.75
+POS0 8 8 -0.5 0.5
+POS1 56 8 1.5 1
+POS2 8 56 0.5 2
+COUNTS red=408 blue=3688 other=0 fnv1a=37018f85
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff ff0000ff ff0000ff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 192
+BEGIN 193 cross_range_vary_w viewport=off func=LESS ref=1
+POS0 8 8 -0.5 0.5
+POS1 56 8 1.5 1
+POS2 8 56 0.5 2
+COUNTS red=952 blue=3144 other=0 fnv1a=e294cc85
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff ff0000ff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff
+ROW y=20 0000ffff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff ff0000ff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff ff0000ff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff ff0000ff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 193
+BEGIN 194 cross_range_vary_w viewport=off func=GREATER ref=1
+POS0 8 8 -0.5 0.5
+POS1 56 8 1.5 1
+POS2 8 56 0.5 2
+COUNTS red=176 blue=3920 other=0 fnv1a=a5230345
+ROW y=04 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=12 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff ff0000ff 0000ffff 0000ffff
+ROW y=20 0000ffff 0000ffff 0000ffff 0000ffff ff0000ff 0000ffff 0000ffff 0000ffff
+ROW y=28 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=36 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=44 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=52 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+ROW y=60 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff 0000ffff
+END 194
+DONE cases=195 io_errors=0
