@@ -1,0 +1,69 @@
+{
+  "PS Vita 1000": {
+    "device": "PS Vita 1000 (Fat/OLED)",
+    "firmware": "3.74",
+    "cases": 2828,
+    "io_errors": 0
+  },
+  "OpenGL before": {
+    "backend": "OpenGL",
+    "binary_sha256": "638bc01ab873be428b8ca3b3e08706f567b985e51caf308648b738380c8637f6",
+    "vpk_sha256": "296a16c50b9c0f3ed6628f2a9833ed250b7ea214e781298512cc3a123529ecaf",
+    "started_utc": "2026-12-04T21:55:23.631589+00:00",
+    "expected_cases": 2828,
+    "implementation": "Vulkan guarded unnormalized-depth fix; OpenGL normalized-depth baseline (no new GL fix yet)",
+    "device": "NVIDIA GeForce RTX 3060/PCIe/SSE2",
+    "ppm_files": 2828,
+    "done": [
+      "2828",
+      "0"
+    ],
+    "completed": true
+  },
+  "OpenGL fixed": {
+    "backend": "OpenGL",
+    "binary_sha256": "b536b0ba574bdcfebe2ea8db49dd6286e9ed9a2ef07bb6b552e3d59de9c19665",
+    "vpk_sha256": "296a16c50b9c0f3ed6628f2a9833ed250b7ea214e781298512cc3a123529ecaf",
+    "started_utc": "2026-12-04T23:32:17.459031+00:00",
+    "expected_cases": 2828,
+    "implementation": "OpenGL NV floating depth + noperspective gl_FragDepth replacement; separate cached variants; early-test interlock draws retain normalized fallback",
+    "device": "NVIDIA GeForce RTX 3060/PCIe/SSE2",
+    "ppm_files": 2828,
+    "done": [
+      "2828",
+      "0"
+    ],
+    "completed": true
+  },
+  "Vulkan before": {
+    "backend": "Vulkan",
+    "software_renderer_requested": false,
+    "binary_sha256": "fd56ecae0e1ebf806b6d371e0d311f0be4b9b83df034c90df6a751daa32a2ec7",
+    "vpk_sha256": "296a16c50b9c0f3ed6628f2a9833ed250b7ea214e781298512cc3a123529ecaf",
+    "started_utc": "2026-12-06T19:27:09.740954+00:00",
+    "expected_cases": 2828,
+    "implementation": "Controlled Vulkan baseline without Z>1 support; normalized window depth. X/Y and origin fixes remain, but the range probe uses W=1 so the Vulkan coordinate fix does not change coverage. This is a new baseline capture, not a claimed historical original run.",
+    "device": "NVIDIA GeForce RTX 3060",
+    "ppm_files": 2828,
+    "done": [
+      "2828",
+      "0"
+    ],
+    "completed": true
+  },
+  "Vulkan fixed": {
+    "backend": "Vulkan",
+    "binary_sha256": "638bc01ab873be428b8ca3b3e08706f567b985e51caf308648b738380c8637f6",
+    "vpk_sha256": "296a16c50b9c0f3ed6628f2a9833ed250b7ea214e781298512cc3a123529ecaf",
+    "started_utc": "2026-12-04T22:01:29.439472+00:00",
+    "expected_cases": 2828,
+    "implementation": "Vulkan guarded unnormalized-depth fix; OpenGL normalized-depth baseline (no new GL fix yet)",
+    "device": "NVIDIA GeForce RTX 3060",
+    "ppm_files": 2828,
+    "done": [
+      "2828",
+      "0"
+    ],
+    "completed": true
+  }
+}
