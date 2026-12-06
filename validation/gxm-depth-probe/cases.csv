@@ -1,0 +1,781 @@
+capture,case,label,different_pixels,different_samples
+OpenGL depth only,0,control_enabled_z025 viewport=on func=LESS ref=0.5,158,0
+OpenGL depth only,1,control_enabled_z025 viewport=on func=GREATER ref=0.5,64,0
+OpenGL depth only,2,control_enabled_z025 viewport=on func=LESS ref=0.5,158,0
+OpenGL depth only,3,control_enabled_z025 viewport=on func=GREATER ref=0.5,64,0
+OpenGL depth only,4,control_enabled_z025 viewport=on func=LESS ref=0.5,158,0
+OpenGL depth only,5,control_enabled_z025 viewport=on func=GREATER ref=0.5,64,0
+OpenGL depth only,6,control_enabled_z025 viewport=on func=LESS ref=0.5,158,0
+OpenGL depth only,7,control_enabled_z025 viewport=on func=GREATER ref=0.5,64,0
+OpenGL depth only,8,constant_z-0.25_w1 viewport=off func=ALWAYS ref=0.5,0,0
+OpenGL depth only,9,constant_z-0.25_w1 viewport=off func=LESS ref=0,64,0
+OpenGL depth only,10,constant_z-0.25_w1 viewport=off func=GREATER ref=0,64,0
+OpenGL depth only,11,constant_z-0.25_w1 viewport=off func=LESS ref=0.25,0,0
+OpenGL depth only,12,constant_z-0.25_w1 viewport=off func=GREATER ref=0.25,64,0
+OpenGL depth only,13,constant_z-0.25_w1 viewport=off func=LESS ref=0.5,0,0
+OpenGL depth only,14,constant_z-0.25_w1 viewport=off func=GREATER ref=0.5,64,0
+OpenGL depth only,15,constant_z-0.25_w1 viewport=off func=LESS ref=0.75,0,0
+OpenGL depth only,16,constant_z-0.25_w1 viewport=off func=GREATER ref=0.75,64,0
+OpenGL depth only,17,constant_z-0.25_w1 viewport=off func=LESS ref=1,0,0
+OpenGL depth only,18,constant_z-0.25_w1 viewport=off func=GREATER ref=1,64,0
+OpenGL depth only,19,constant_z0.00_w1 viewport=off func=ALWAYS ref=0.5,0,0
+OpenGL depth only,20,constant_z0.00_w1 viewport=off func=LESS ref=0,64,0
+OpenGL depth only,21,constant_z0.00_w1 viewport=off func=GREATER ref=0,64,0
+OpenGL depth only,22,constant_z0.00_w1 viewport=off func=LESS ref=0.25,0,0
+OpenGL depth only,23,constant_z0.00_w1 viewport=off func=GREATER ref=0.25,64,0
+OpenGL depth only,24,constant_z0.00_w1 viewport=off func=LESS ref=0.5,0,0
+OpenGL depth only,25,constant_z0.00_w1 viewport=off func=GREATER ref=0.5,64,0
+OpenGL depth only,26,constant_z0.00_w1 viewport=off func=LESS ref=0.75,0,0
+OpenGL depth only,27,constant_z0.00_w1 viewport=off func=GREATER ref=0.75,64,0
+OpenGL depth only,28,constant_z0.00_w1 viewport=off func=LESS ref=1,0,0
+OpenGL depth only,29,constant_z0.00_w1 viewport=off func=GREATER ref=1,64,0
+OpenGL depth only,30,constant_z0.25_w1 viewport=off func=ALWAYS ref=0.5,0,0
+OpenGL depth only,31,constant_z0.25_w1 viewport=off func=LESS ref=0,64,0
+OpenGL depth only,32,constant_z0.25_w1 viewport=off func=GREATER ref=0,0,0
+OpenGL depth only,33,constant_z0.25_w1 viewport=off func=LESS ref=0.25,64,0
+OpenGL depth only,34,constant_z0.25_w1 viewport=off func=GREATER ref=0.25,64,0
+OpenGL depth only,35,constant_z0.25_w1 viewport=off func=LESS ref=0.5,0,0
+OpenGL depth only,36,constant_z0.25_w1 viewport=off func=GREATER ref=0.5,64,0
+OpenGL depth only,37,constant_z0.25_w1 viewport=off func=LESS ref=0.75,0,0
+OpenGL depth only,38,constant_z0.25_w1 viewport=off func=GREATER ref=0.75,64,0
+OpenGL depth only,39,constant_z0.25_w1 viewport=off func=LESS ref=1,0,0
+OpenGL depth only,40,constant_z0.25_w1 viewport=off func=GREATER ref=1,64,0
+OpenGL depth only,41,constant_z0.50_w1 viewport=off func=ALWAYS ref=0.5,0,0
+OpenGL depth only,42,constant_z0.50_w1 viewport=off func=LESS ref=0,64,0
+OpenGL depth only,43,constant_z0.50_w1 viewport=off func=GREATER ref=0,0,0
+OpenGL depth only,44,constant_z0.50_w1 viewport=off func=LESS ref=0.25,64,0
+OpenGL depth only,45,constant_z0.50_w1 viewport=off func=GREATER ref=0.25,0,0
+OpenGL depth only,46,constant_z0.50_w1 viewport=off func=LESS ref=0.5,64,0
+OpenGL depth only,47,constant_z0.50_w1 viewport=off func=GREATER ref=0.5,64,0
+OpenGL depth only,48,constant_z0.50_w1 viewport=off func=LESS ref=0.75,0,0
+OpenGL depth only,49,constant_z0.50_w1 viewport=off func=GREATER ref=0.75,64,0
+OpenGL depth only,50,constant_z0.50_w1 viewport=off func=LESS ref=1,0,0
+OpenGL depth only,51,constant_z0.50_w1 viewport=off func=GREATER ref=1,64,0
+OpenGL depth only,52,constant_z0.75_w1 viewport=off func=ALWAYS ref=0.5,0,0
+OpenGL depth only,53,constant_z0.75_w1 viewport=off func=LESS ref=0,64,0
+OpenGL depth only,54,constant_z0.75_w1 viewport=off func=GREATER ref=0,0,0
+OpenGL depth only,55,constant_z0.75_w1 viewport=off func=LESS ref=0.25,64,0
+OpenGL depth only,56,constant_z0.75_w1 viewport=off func=GREATER ref=0.25,0,0
+OpenGL depth only,57,constant_z0.75_w1 viewport=off func=LESS ref=0.5,64,0
+OpenGL depth only,58,constant_z0.75_w1 viewport=off func=GREATER ref=0.5,0,0
+OpenGL depth only,59,constant_z0.75_w1 viewport=off func=LESS ref=0.75,64,0
+OpenGL depth only,60,constant_z0.75_w1 viewport=off func=GREATER ref=0.75,64,0
+OpenGL depth only,61,constant_z0.75_w1 viewport=off func=LESS ref=1,0,0
+OpenGL depth only,62,constant_z0.75_w1 viewport=off func=GREATER ref=1,64,0
+OpenGL depth only,63,constant_z1.00_w1 viewport=off func=ALWAYS ref=0.5,0,0
+OpenGL depth only,64,constant_z1.00_w1 viewport=off func=LESS ref=0,64,0
+OpenGL depth only,65,constant_z1.00_w1 viewport=off func=GREATER ref=0,0,0
+OpenGL depth only,66,constant_z1.00_w1 viewport=off func=LESS ref=0.25,64,0
+OpenGL depth only,67,constant_z1.00_w1 viewport=off func=GREATER ref=0.25,0,0
+OpenGL depth only,68,constant_z1.00_w1 viewport=off func=LESS ref=0.5,64,0
+OpenGL depth only,69,constant_z1.00_w1 viewport=off func=GREATER ref=0.5,0,0
+OpenGL depth only,70,constant_z1.00_w1 viewport=off func=LESS ref=0.75,64,0
+OpenGL depth only,71,constant_z1.00_w1 viewport=off func=GREATER ref=0.75,0,0
+OpenGL depth only,72,constant_z1.00_w1 viewport=off func=LESS ref=1,64,0
+OpenGL depth only,73,constant_z1.00_w1 viewport=off func=GREATER ref=1,64,0
+OpenGL depth only,74,constant_z1.25_w1 viewport=off func=ALWAYS ref=0.5,0,0
+OpenGL depth only,75,constant_z1.25_w1 viewport=off func=LESS ref=0,64,0
+OpenGL depth only,76,constant_z1.25_w1 viewport=off func=GREATER ref=0,0,0
+OpenGL depth only,77,constant_z1.25_w1 viewport=off func=LESS ref=0.25,64,0
+OpenGL depth only,78,constant_z1.25_w1 viewport=off func=GREATER ref=0.25,0,0
+OpenGL depth only,79,constant_z1.25_w1 viewport=off func=LESS ref=0.5,64,0
+OpenGL depth only,80,constant_z1.25_w1 viewport=off func=GREATER ref=0.5,0,0
+OpenGL depth only,81,constant_z1.25_w1 viewport=off func=LESS ref=0.75,64,0
+OpenGL depth only,82,constant_z1.25_w1 viewport=off func=GREATER ref=0.75,0,0
+OpenGL depth only,83,constant_z1.25_w1 viewport=off func=LESS ref=1,64,0
+OpenGL depth only,84,constant_z1.25_w1 viewport=off func=GREATER ref=1,0,0
+OpenGL depth only,85,constant_z0.25_w0.50 viewport=off func=ALWAYS ref=0.5,0,0
+OpenGL depth only,86,constant_z0.25_w0.50 viewport=off func=LESS ref=0,64,0
+OpenGL depth only,87,constant_z0.25_w0.50 viewport=off func=GREATER ref=0,0,0
+OpenGL depth only,88,constant_z0.25_w0.50 viewport=off func=LESS ref=0.25,64,0
+OpenGL depth only,89,constant_z0.25_w0.50 viewport=off func=GREATER ref=0.25,64,0
+OpenGL depth only,90,constant_z0.25_w0.50 viewport=off func=LESS ref=0.5,0,0
+OpenGL depth only,91,constant_z0.25_w0.50 viewport=off func=GREATER ref=0.5,64,0
+OpenGL depth only,92,constant_z0.25_w0.50 viewport=off func=LESS ref=0.75,0,0
+OpenGL depth only,93,constant_z0.25_w0.50 viewport=off func=GREATER ref=0.75,64,0
+OpenGL depth only,94,constant_z0.25_w0.50 viewport=off func=LESS ref=1,0,0
+OpenGL depth only,95,constant_z0.25_w0.50 viewport=off func=GREATER ref=1,64,0
+OpenGL depth only,96,constant_z0.75_w0.50 viewport=off func=ALWAYS ref=0.5,0,0
+OpenGL depth only,97,constant_z0.75_w0.50 viewport=off func=LESS ref=0,64,0
+OpenGL depth only,98,constant_z0.75_w0.50 viewport=off func=GREATER ref=0,0,0
+OpenGL depth only,99,constant_z0.75_w0.50 viewport=off func=LESS ref=0.25,64,0
+OpenGL depth only,100,constant_z0.75_w0.50 viewport=off func=GREATER ref=0.25,0,0
+OpenGL depth only,101,constant_z0.75_w0.50 viewport=off func=LESS ref=0.5,64,0
+OpenGL depth only,102,constant_z0.75_w0.50 viewport=off func=GREATER ref=0.5,0,0
+OpenGL depth only,103,constant_z0.75_w0.50 viewport=off func=LESS ref=0.75,64,0
+OpenGL depth only,104,constant_z0.75_w0.50 viewport=off func=GREATER ref=0.75,64,0
+OpenGL depth only,105,constant_z0.75_w0.50 viewport=off func=LESS ref=1,0,0
+OpenGL depth only,106,constant_z0.75_w0.50 viewport=off func=GREATER ref=1,64,0
+OpenGL depth only,107,constant_z0.25_w2.00 viewport=off func=ALWAYS ref=0.5,0,0
+OpenGL depth only,108,constant_z0.25_w2.00 viewport=off func=LESS ref=0,64,0
+OpenGL depth only,109,constant_z0.25_w2.00 viewport=off func=GREATER ref=0,0,0
+OpenGL depth only,110,constant_z0.25_w2.00 viewport=off func=LESS ref=0.25,64,0
+OpenGL depth only,111,constant_z0.25_w2.00 viewport=off func=GREATER ref=0.25,64,0
+OpenGL depth only,112,constant_z0.25_w2.00 viewport=off func=LESS ref=0.5,0,0
+OpenGL depth only,113,constant_z0.25_w2.00 viewport=off func=GREATER ref=0.5,64,0
+OpenGL depth only,114,constant_z0.25_w2.00 viewport=off func=LESS ref=0.75,0,0
+OpenGL depth only,115,constant_z0.25_w2.00 viewport=off func=GREATER ref=0.75,64,0
+OpenGL depth only,116,constant_z0.25_w2.00 viewport=off func=LESS ref=1,0,0
+OpenGL depth only,117,constant_z0.25_w2.00 viewport=off func=GREATER ref=1,64,0
+OpenGL depth only,118,constant_z0.75_w2.00 viewport=off func=ALWAYS ref=0.5,0,0
+OpenGL depth only,119,constant_z0.75_w2.00 viewport=off func=LESS ref=0,64,0
+OpenGL depth only,120,constant_z0.75_w2.00 viewport=off func=GREATER ref=0,0,0
+OpenGL depth only,121,constant_z0.75_w2.00 viewport=off func=LESS ref=0.25,64,0
+OpenGL depth only,122,constant_z0.75_w2.00 viewport=off func=GREATER ref=0.25,0,0
+OpenGL depth only,123,constant_z0.75_w2.00 viewport=off func=LESS ref=0.5,64,0
+OpenGL depth only,124,constant_z0.75_w2.00 viewport=off func=GREATER ref=0.5,0,0
+OpenGL depth only,125,constant_z0.75_w2.00 viewport=off func=LESS ref=0.75,64,0
+OpenGL depth only,126,constant_z0.75_w2.00 viewport=off func=GREATER ref=0.75,64,0
+OpenGL depth only,127,constant_z0.75_w2.00 viewport=off func=LESS ref=1,0,0
+OpenGL depth only,128,constant_z0.75_w2.00 viewport=off func=GREATER ref=1,64,0
+OpenGL depth only,129,constant_z0.25_w4.00 viewport=off func=ALWAYS ref=0.5,1656,21
+OpenGL depth only,130,constant_z0.25_w4.00 viewport=off func=LESS ref=0,64,0
+OpenGL depth only,131,constant_z0.25_w4.00 viewport=off func=GREATER ref=0,1656,21
+OpenGL depth only,132,constant_z0.25_w4.00 viewport=off func=LESS ref=0.25,64,0
+OpenGL depth only,133,constant_z0.25_w4.00 viewport=off func=GREATER ref=0.25,64,0
+OpenGL depth only,134,constant_z0.25_w4.00 viewport=off func=LESS ref=0.5,1656,21
+OpenGL depth only,135,constant_z0.25_w4.00 viewport=off func=GREATER ref=0.5,64,0
+OpenGL depth only,136,constant_z0.25_w4.00 viewport=off func=LESS ref=0.75,1656,21
+OpenGL depth only,137,constant_z0.25_w4.00 viewport=off func=GREATER ref=0.75,64,0
+OpenGL depth only,138,constant_z0.25_w4.00 viewport=off func=LESS ref=1,1656,21
+OpenGL depth only,139,constant_z0.25_w4.00 viewport=off func=GREATER ref=1,64,0
+OpenGL depth only,140,constant_z0.75_w4.00 viewport=off func=ALWAYS ref=0.5,1656,21
+OpenGL depth only,141,constant_z0.75_w4.00 viewport=off func=LESS ref=0,64,0
+OpenGL depth only,142,constant_z0.75_w4.00 viewport=off func=GREATER ref=0,1656,21
+OpenGL depth only,143,constant_z0.75_w4.00 viewport=off func=LESS ref=0.25,64,0
+OpenGL depth only,144,constant_z0.75_w4.00 viewport=off func=GREATER ref=0.25,1656,21
+OpenGL depth only,145,constant_z0.75_w4.00 viewport=off func=LESS ref=0.5,64,0
+OpenGL depth only,146,constant_z0.75_w4.00 viewport=off func=GREATER ref=0.5,1656,21
+OpenGL depth only,147,constant_z0.75_w4.00 viewport=off func=LESS ref=0.75,64,0
+OpenGL depth only,148,constant_z0.75_w4.00 viewport=off func=GREATER ref=0.75,64,0
+OpenGL depth only,149,constant_z0.75_w4.00 viewport=off func=LESS ref=1,1656,21
+OpenGL depth only,150,constant_z0.75_w4.00 viewport=off func=GREATER ref=1,64,0
+OpenGL depth only,151,vary_w_constant_z viewport=off func=ALWAYS ref=0.5,772,8
+OpenGL depth only,152,vary_w_constant_z viewport=off func=LESS ref=0,64,0
+OpenGL depth only,153,vary_w_constant_z viewport=off func=GREATER ref=0,772,8
+OpenGL depth only,154,vary_w_constant_z viewport=off func=LESS ref=0.25,64,0
+OpenGL depth only,155,vary_w_constant_z viewport=off func=GREATER ref=0.25,64,0
+OpenGL depth only,156,vary_w_constant_z viewport=off func=LESS ref=0.5,772,8
+OpenGL depth only,157,vary_w_constant_z viewport=off func=GREATER ref=0.5,64,0
+OpenGL depth only,158,vary_w_constant_z viewport=off func=LESS ref=0.75,772,8
+OpenGL depth only,159,vary_w_constant_z viewport=off func=GREATER ref=0.75,64,0
+OpenGL depth only,160,vary_w_constant_z viewport=off func=LESS ref=1,772,8
+OpenGL depth only,161,vary_w_constant_z viewport=off func=GREATER ref=1,64,0
+OpenGL depth only,162,vary_z_and_w viewport=off func=ALWAYS ref=0.5,772,8
+OpenGL depth only,163,vary_z_and_w viewport=off func=LESS ref=0,64,0
+OpenGL depth only,164,vary_z_and_w viewport=off func=GREATER ref=0,772,8
+OpenGL depth only,165,vary_z_and_w viewport=off func=LESS ref=0.25,123,1
+OpenGL depth only,166,vary_z_and_w viewport=off func=GREATER ref=0.25,727,9
+OpenGL depth only,167,vary_z_and_w viewport=off func=LESS ref=0.5,475,6
+OpenGL depth only,168,vary_z_and_w viewport=off func=GREATER ref=0.5,451,4
+OpenGL depth only,169,vary_z_and_w viewport=off func=LESS ref=0.75,727,8
+OpenGL depth only,170,vary_z_and_w viewport=off func=GREATER ref=0.75,163,0
+OpenGL depth only,171,vary_z_and_w viewport=off func=LESS ref=1,772,8
+OpenGL depth only,172,vary_z_and_w viewport=off func=GREATER ref=1,64,0
+OpenGL depth only,173,cross_range_w1 viewport=off func=ALWAYS ref=0.5,916,9
+OpenGL depth only,174,cross_range_w1 viewport=off func=LESS ref=0,64,0
+OpenGL depth only,175,cross_range_w1 viewport=off func=GREATER ref=0,916,9
+OpenGL depth only,176,cross_range_w1 viewport=off func=LESS ref=0.25,182,3
+OpenGL depth only,177,cross_range_w1 viewport=off func=GREATER ref=0.25,842,10
+OpenGL depth only,178,cross_range_w1 viewport=off func=LESS ref=0.5,548,8
+OpenGL depth only,179,cross_range_w1 viewport=off func=GREATER ref=0.5,624,7
+OpenGL depth only,180,cross_range_w1 viewport=off func=LESS ref=0.75,764,9
+OpenGL depth only,181,cross_range_w1 viewport=off func=GREATER ref=0.75,376,4
+OpenGL depth only,182,cross_range_w1 viewport=off func=LESS ref=1,780,8
+OpenGL depth only,183,cross_range_w1 viewport=off func=GREATER ref=1,200,1
+OpenGL depth only,184,cross_range_vary_w viewport=off func=ALWAYS ref=0.5,772,8
+OpenGL depth only,185,cross_range_vary_w viewport=off func=LESS ref=0,64,0
+OpenGL depth only,186,cross_range_vary_w viewport=off func=GREATER ref=0,772,8
+OpenGL depth only,187,cross_range_vary_w viewport=off func=LESS ref=0.25,149,0
+OpenGL depth only,188,cross_range_vary_w viewport=off func=GREATER ref=0.25,713,8
+OpenGL depth only,189,cross_range_vary_w viewport=off func=LESS ref=0.5,410,6
+OpenGL depth only,190,cross_range_vary_w viewport=off func=GREATER ref=0.5,536,8
+OpenGL depth only,191,cross_range_vary_w viewport=off func=LESS ref=0.75,626,7
+OpenGL depth only,192,cross_range_vary_w viewport=off func=GREATER ref=0.75,344,3
+OpenGL depth only,193,cross_range_vary_w viewport=off func=LESS ref=1,669,7
+OpenGL depth only,194,cross_range_vary_w viewport=off func=GREATER ref=1,217,1
+OpenGL fixed,0,control_enabled_z025 viewport=on func=LESS ref=0.5,0,0
+OpenGL fixed,1,control_enabled_z025 viewport=on func=GREATER ref=0.5,0,0
+OpenGL fixed,2,control_enabled_z025 viewport=on func=LESS ref=0.5,0,0
+OpenGL fixed,3,control_enabled_z025 viewport=on func=GREATER ref=0.5,0,0
+OpenGL fixed,4,control_enabled_z025 viewport=on func=LESS ref=0.5,0,0
+OpenGL fixed,5,control_enabled_z025 viewport=on func=GREATER ref=0.5,0,0
+OpenGL fixed,6,control_enabled_z025 viewport=on func=LESS ref=0.5,0,0
+OpenGL fixed,7,control_enabled_z025 viewport=on func=GREATER ref=0.5,0,0
+OpenGL fixed,8,constant_z-0.25_w1 viewport=off func=ALWAYS ref=0.5,0,0
+OpenGL fixed,9,constant_z-0.25_w1 viewport=off func=LESS ref=0,0,0
+OpenGL fixed,10,constant_z-0.25_w1 viewport=off func=GREATER ref=0,0,0
+OpenGL fixed,11,constant_z-0.25_w1 viewport=off func=LESS ref=0.25,0,0
+OpenGL fixed,12,constant_z-0.25_w1 viewport=off func=GREATER ref=0.25,0,0
+OpenGL fixed,13,constant_z-0.25_w1 viewport=off func=LESS ref=0.5,0,0
+OpenGL fixed,14,constant_z-0.25_w1 viewport=off func=GREATER ref=0.5,0,0
+OpenGL fixed,15,constant_z-0.25_w1 viewport=off func=LESS ref=0.75,0,0
+OpenGL fixed,16,constant_z-0.25_w1 viewport=off func=GREATER ref=0.75,0,0
+OpenGL fixed,17,constant_z-0.25_w1 viewport=off func=LESS ref=1,0,0
+OpenGL fixed,18,constant_z-0.25_w1 viewport=off func=GREATER ref=1,0,0
+OpenGL fixed,19,constant_z0.00_w1 viewport=off func=ALWAYS ref=0.5,0,0
+OpenGL fixed,20,constant_z0.00_w1 viewport=off func=LESS ref=0,0,0
+OpenGL fixed,21,constant_z0.00_w1 viewport=off func=GREATER ref=0,0,0
+OpenGL fixed,22,constant_z0.00_w1 viewport=off func=LESS ref=0.25,0,0
+OpenGL fixed,23,constant_z0.00_w1 viewport=off func=GREATER ref=0.25,0,0
+OpenGL fixed,24,constant_z0.00_w1 viewport=off func=LESS ref=0.5,0,0
+OpenGL fixed,25,constant_z0.00_w1 viewport=off func=GREATER ref=0.5,0,0
+OpenGL fixed,26,constant_z0.00_w1 viewport=off func=LESS ref=0.75,0,0
+OpenGL fixed,27,constant_z0.00_w1 viewport=off func=GREATER ref=0.75,0,0
+OpenGL fixed,28,constant_z0.00_w1 viewport=off func=LESS ref=1,0,0
+OpenGL fixed,29,constant_z0.00_w1 viewport=off func=GREATER ref=1,0,0
+OpenGL fixed,30,constant_z0.25_w1 viewport=off func=ALWAYS ref=0.5,0,0
+OpenGL fixed,31,constant_z0.25_w1 viewport=off func=LESS ref=0,0,0
+OpenGL fixed,32,constant_z0.25_w1 viewport=off func=GREATER ref=0,0,0
+OpenGL fixed,33,constant_z0.25_w1 viewport=off func=LESS ref=0.25,0,0
+OpenGL fixed,34,constant_z0.25_w1 viewport=off func=GREATER ref=0.25,0,0
+OpenGL fixed,35,constant_z0.25_w1 viewport=off func=LESS ref=0.5,0,0
+OpenGL fixed,36,constant_z0.25_w1 viewport=off func=GREATER ref=0.5,0,0
+OpenGL fixed,37,constant_z0.25_w1 viewport=off func=LESS ref=0.75,0,0
+OpenGL fixed,38,constant_z0.25_w1 viewport=off func=GREATER ref=0.75,0,0
+OpenGL fixed,39,constant_z0.25_w1 viewport=off func=LESS ref=1,0,0
+OpenGL fixed,40,constant_z0.25_w1 viewport=off func=GREATER ref=1,0,0
+OpenGL fixed,41,constant_z0.50_w1 viewport=off func=ALWAYS ref=0.5,0,0
+OpenGL fixed,42,constant_z0.50_w1 viewport=off func=LESS ref=0,0,0
+OpenGL fixed,43,constant_z0.50_w1 viewport=off func=GREATER ref=0,0,0
+OpenGL fixed,44,constant_z0.50_w1 viewport=off func=LESS ref=0.25,0,0
+OpenGL fixed,45,constant_z0.50_w1 viewport=off func=GREATER ref=0.25,0,0
+OpenGL fixed,46,constant_z0.50_w1 viewport=off func=LESS ref=0.5,0,0
+OpenGL fixed,47,constant_z0.50_w1 viewport=off func=GREATER ref=0.5,0,0
+OpenGL fixed,48,constant_z0.50_w1 viewport=off func=LESS ref=0.75,0,0
+OpenGL fixed,49,constant_z0.50_w1 viewport=off func=GREATER ref=0.75,0,0
+OpenGL fixed,50,constant_z0.50_w1 viewport=off func=LESS ref=1,0,0
+OpenGL fixed,51,constant_z0.50_w1 viewport=off func=GREATER ref=1,0,0
+OpenGL fixed,52,constant_z0.75_w1 viewport=off func=ALWAYS ref=0.5,0,0
+OpenGL fixed,53,constant_z0.75_w1 viewport=off func=LESS ref=0,0,0
+OpenGL fixed,54,constant_z0.75_w1 viewport=off func=GREATER ref=0,0,0
+OpenGL fixed,55,constant_z0.75_w1 viewport=off func=LESS ref=0.25,0,0
+OpenGL fixed,56,constant_z0.75_w1 viewport=off func=GREATER ref=0.25,0,0
+OpenGL fixed,57,constant_z0.75_w1 viewport=off func=LESS ref=0.5,0,0
+OpenGL fixed,58,constant_z0.75_w1 viewport=off func=GREATER ref=0.5,0,0
+OpenGL fixed,59,constant_z0.75_w1 viewport=off func=LESS ref=0.75,0,0
+OpenGL fixed,60,constant_z0.75_w1 viewport=off func=GREATER ref=0.75,0,0
+OpenGL fixed,61,constant_z0.75_w1 viewport=off func=LESS ref=1,0,0
+OpenGL fixed,62,constant_z0.75_w1 viewport=off func=GREATER ref=1,0,0
+OpenGL fixed,63,constant_z1.00_w1 viewport=off func=ALWAYS ref=0.5,0,0
+OpenGL fixed,64,constant_z1.00_w1 viewport=off func=LESS ref=0,0,0
+OpenGL fixed,65,constant_z1.00_w1 viewport=off func=GREATER ref=0,0,0
+OpenGL fixed,66,constant_z1.00_w1 viewport=off func=LESS ref=0.25,0,0
+OpenGL fixed,67,constant_z1.00_w1 viewport=off func=GREATER ref=0.25,0,0
+OpenGL fixed,68,constant_z1.00_w1 viewport=off func=LESS ref=0.5,0,0
+OpenGL fixed,69,constant_z1.00_w1 viewport=off func=GREATER ref=0.5,0,0
+OpenGL fixed,70,constant_z1.00_w1 viewport=off func=LESS ref=0.75,0,0
+OpenGL fixed,71,constant_z1.00_w1 viewport=off func=GREATER ref=0.75,0,0
+OpenGL fixed,72,constant_z1.00_w1 viewport=off func=LESS ref=1,0,0
+OpenGL fixed,73,constant_z1.00_w1 viewport=off func=GREATER ref=1,0,0
+OpenGL fixed,74,constant_z1.25_w1 viewport=off func=ALWAYS ref=0.5,0,0
+OpenGL fixed,75,constant_z1.25_w1 viewport=off func=LESS ref=0,0,0
+OpenGL fixed,76,constant_z1.25_w1 viewport=off func=GREATER ref=0,0,0
+OpenGL fixed,77,constant_z1.25_w1 viewport=off func=LESS ref=0.25,0,0
+OpenGL fixed,78,constant_z1.25_w1 viewport=off func=GREATER ref=0.25,0,0
+OpenGL fixed,79,constant_z1.25_w1 viewport=off func=LESS ref=0.5,0,0
+OpenGL fixed,80,constant_z1.25_w1 viewport=off func=GREATER ref=0.5,0,0
+OpenGL fixed,81,constant_z1.25_w1 viewport=off func=LESS ref=0.75,0,0
+OpenGL fixed,82,constant_z1.25_w1 viewport=off func=GREATER ref=0.75,0,0
+OpenGL fixed,83,constant_z1.25_w1 viewport=off func=LESS ref=1,0,0
+OpenGL fixed,84,constant_z1.25_w1 viewport=off func=GREATER ref=1,0,0
+OpenGL fixed,85,constant_z0.25_w0.50 viewport=off func=ALWAYS ref=0.5,0,0
+OpenGL fixed,86,constant_z0.25_w0.50 viewport=off func=LESS ref=0,0,0
+OpenGL fixed,87,constant_z0.25_w0.50 viewport=off func=GREATER ref=0,0,0
+OpenGL fixed,88,constant_z0.25_w0.50 viewport=off func=LESS ref=0.25,0,0
+OpenGL fixed,89,constant_z0.25_w0.50 viewport=off func=GREATER ref=0.25,0,0
+OpenGL fixed,90,constant_z0.25_w0.50 viewport=off func=LESS ref=0.5,0,0
+OpenGL fixed,91,constant_z0.25_w0.50 viewport=off func=GREATER ref=0.5,0,0
+OpenGL fixed,92,constant_z0.25_w0.50 viewport=off func=LESS ref=0.75,0,0
+OpenGL fixed,93,constant_z0.25_w0.50 viewport=off func=GREATER ref=0.75,0,0
+OpenGL fixed,94,constant_z0.25_w0.50 viewport=off func=LESS ref=1,0,0
+OpenGL fixed,95,constant_z0.25_w0.50 viewport=off func=GREATER ref=1,0,0
+OpenGL fixed,96,constant_z0.75_w0.50 viewport=off func=ALWAYS ref=0.5,0,0
+OpenGL fixed,97,constant_z0.75_w0.50 viewport=off func=LESS ref=0,0,0
+OpenGL fixed,98,constant_z0.75_w0.50 viewport=off func=GREATER ref=0,0,0
+OpenGL fixed,99,constant_z0.75_w0.50 viewport=off func=LESS ref=0.25,0,0
+OpenGL fixed,100,constant_z0.75_w0.50 viewport=off func=GREATER ref=0.25,0,0
+OpenGL fixed,101,constant_z0.75_w0.50 viewport=off func=LESS ref=0.5,0,0
+OpenGL fixed,102,constant_z0.75_w0.50 viewport=off func=GREATER ref=0.5,0,0
+OpenGL fixed,103,constant_z0.75_w0.50 viewport=off func=LESS ref=0.75,0,0
+OpenGL fixed,104,constant_z0.75_w0.50 viewport=off func=GREATER ref=0.75,0,0
+OpenGL fixed,105,constant_z0.75_w0.50 viewport=off func=LESS ref=1,0,0
+OpenGL fixed,106,constant_z0.75_w0.50 viewport=off func=GREATER ref=1,0,0
+OpenGL fixed,107,constant_z0.25_w2.00 viewport=off func=ALWAYS ref=0.5,0,0
+OpenGL fixed,108,constant_z0.25_w2.00 viewport=off func=LESS ref=0,0,0
+OpenGL fixed,109,constant_z0.25_w2.00 viewport=off func=GREATER ref=0,0,0
+OpenGL fixed,110,constant_z0.25_w2.00 viewport=off func=LESS ref=0.25,0,0
+OpenGL fixed,111,constant_z0.25_w2.00 viewport=off func=GREATER ref=0.25,0,0
+OpenGL fixed,112,constant_z0.25_w2.00 viewport=off func=LESS ref=0.5,0,0
+OpenGL fixed,113,constant_z0.25_w2.00 viewport=off func=GREATER ref=0.5,0,0
+OpenGL fixed,114,constant_z0.25_w2.00 viewport=off func=LESS ref=0.75,0,0
+OpenGL fixed,115,constant_z0.25_w2.00 viewport=off func=GREATER ref=0.75,0,0
+OpenGL fixed,116,constant_z0.25_w2.00 viewport=off func=LESS ref=1,0,0
+OpenGL fixed,117,constant_z0.25_w2.00 viewport=off func=GREATER ref=1,0,0
+OpenGL fixed,118,constant_z0.75_w2.00 viewport=off func=ALWAYS ref=0.5,0,0
+OpenGL fixed,119,constant_z0.75_w2.00 viewport=off func=LESS ref=0,0,0
+OpenGL fixed,120,constant_z0.75_w2.00 viewport=off func=GREATER ref=0,0,0
+OpenGL fixed,121,constant_z0.75_w2.00 viewport=off func=LESS ref=0.25,0,0
+OpenGL fixed,122,constant_z0.75_w2.00 viewport=off func=GREATER ref=0.25,0,0
+OpenGL fixed,123,constant_z0.75_w2.00 viewport=off func=LESS ref=0.5,0,0
+OpenGL fixed,124,constant_z0.75_w2.00 viewport=off func=GREATER ref=0.5,0,0
+OpenGL fixed,125,constant_z0.75_w2.00 viewport=off func=LESS ref=0.75,0,0
+OpenGL fixed,126,constant_z0.75_w2.00 viewport=off func=GREATER ref=0.75,0,0
+OpenGL fixed,127,constant_z0.75_w2.00 viewport=off func=LESS ref=1,0,0
+OpenGL fixed,128,constant_z0.75_w2.00 viewport=off func=GREATER ref=1,0,0
+OpenGL fixed,129,constant_z0.25_w4.00 viewport=off func=ALWAYS ref=0.5,0,0
+OpenGL fixed,130,constant_z0.25_w4.00 viewport=off func=LESS ref=0,0,0
+OpenGL fixed,131,constant_z0.25_w4.00 viewport=off func=GREATER ref=0,0,0
+OpenGL fixed,132,constant_z0.25_w4.00 viewport=off func=LESS ref=0.25,0,0
+OpenGL fixed,133,constant_z0.25_w4.00 viewport=off func=GREATER ref=0.25,0,0
+OpenGL fixed,134,constant_z0.25_w4.00 viewport=off func=LESS ref=0.5,0,0
+OpenGL fixed,135,constant_z0.25_w4.00 viewport=off func=GREATER ref=0.5,0,0
+OpenGL fixed,136,constant_z0.25_w4.00 viewport=off func=LESS ref=0.75,0,0
+OpenGL fixed,137,constant_z0.25_w4.00 viewport=off func=GREATER ref=0.75,0,0
+OpenGL fixed,138,constant_z0.25_w4.00 viewport=off func=LESS ref=1,0,0
+OpenGL fixed,139,constant_z0.25_w4.00 viewport=off func=GREATER ref=1,0,0
+OpenGL fixed,140,constant_z0.75_w4.00 viewport=off func=ALWAYS ref=0.5,0,0
+OpenGL fixed,141,constant_z0.75_w4.00 viewport=off func=LESS ref=0,0,0
+OpenGL fixed,142,constant_z0.75_w4.00 viewport=off func=GREATER ref=0,0,0
+OpenGL fixed,143,constant_z0.75_w4.00 viewport=off func=LESS ref=0.25,0,0
+OpenGL fixed,144,constant_z0.75_w4.00 viewport=off func=GREATER ref=0.25,0,0
+OpenGL fixed,145,constant_z0.75_w4.00 viewport=off func=LESS ref=0.5,0,0
+OpenGL fixed,146,constant_z0.75_w4.00 viewport=off func=GREATER ref=0.5,0,0
+OpenGL fixed,147,constant_z0.75_w4.00 viewport=off func=LESS ref=0.75,0,0
+OpenGL fixed,148,constant_z0.75_w4.00 viewport=off func=GREATER ref=0.75,0,0
+OpenGL fixed,149,constant_z0.75_w4.00 viewport=off func=LESS ref=1,0,0
+OpenGL fixed,150,constant_z0.75_w4.00 viewport=off func=GREATER ref=1,0,0
+OpenGL fixed,151,vary_w_constant_z viewport=off func=ALWAYS ref=0.5,0,0
+OpenGL fixed,152,vary_w_constant_z viewport=off func=LESS ref=0,0,0
+OpenGL fixed,153,vary_w_constant_z viewport=off func=GREATER ref=0,0,0
+OpenGL fixed,154,vary_w_constant_z viewport=off func=LESS ref=0.25,0,0
+OpenGL fixed,155,vary_w_constant_z viewport=off func=GREATER ref=0.25,0,0
+OpenGL fixed,156,vary_w_constant_z viewport=off func=LESS ref=0.5,0,0
+OpenGL fixed,157,vary_w_constant_z viewport=off func=GREATER ref=0.5,0,0
+OpenGL fixed,158,vary_w_constant_z viewport=off func=LESS ref=0.75,0,0
+OpenGL fixed,159,vary_w_constant_z viewport=off func=GREATER ref=0.75,0,0
+OpenGL fixed,160,vary_w_constant_z viewport=off func=LESS ref=1,0,0
+OpenGL fixed,161,vary_w_constant_z viewport=off func=GREATER ref=1,0,0
+OpenGL fixed,162,vary_z_and_w viewport=off func=ALWAYS ref=0.5,0,0
+OpenGL fixed,163,vary_z_and_w viewport=off func=LESS ref=0,0,0
+OpenGL fixed,164,vary_z_and_w viewport=off func=GREATER ref=0,0,0
+OpenGL fixed,165,vary_z_and_w viewport=off func=LESS ref=0.25,0,0
+OpenGL fixed,166,vary_z_and_w viewport=off func=GREATER ref=0.25,0,0
+OpenGL fixed,167,vary_z_and_w viewport=off func=LESS ref=0.5,0,0
+OpenGL fixed,168,vary_z_and_w viewport=off func=GREATER ref=0.5,0,0
+OpenGL fixed,169,vary_z_and_w viewport=off func=LESS ref=0.75,0,0
+OpenGL fixed,170,vary_z_and_w viewport=off func=GREATER ref=0.75,0,0
+OpenGL fixed,171,vary_z_and_w viewport=off func=LESS ref=1,0,0
+OpenGL fixed,172,vary_z_and_w viewport=off func=GREATER ref=1,0,0
+OpenGL fixed,173,cross_range_w1 viewport=off func=ALWAYS ref=0.5,0,0
+OpenGL fixed,174,cross_range_w1 viewport=off func=LESS ref=0,0,0
+OpenGL fixed,175,cross_range_w1 viewport=off func=GREATER ref=0,0,0
+OpenGL fixed,176,cross_range_w1 viewport=off func=LESS ref=0.25,8,0
+OpenGL fixed,177,cross_range_w1 viewport=off func=GREATER ref=0.25,0,0
+OpenGL fixed,178,cross_range_w1 viewport=off func=LESS ref=0.5,8,0
+OpenGL fixed,179,cross_range_w1 viewport=off func=GREATER ref=0.5,0,0
+OpenGL fixed,180,cross_range_w1 viewport=off func=LESS ref=0.75,8,0
+OpenGL fixed,181,cross_range_w1 viewport=off func=GREATER ref=0.75,0,0
+OpenGL fixed,182,cross_range_w1 viewport=off func=LESS ref=1,0,0
+OpenGL fixed,183,cross_range_w1 viewport=off func=GREATER ref=1,0,0
+OpenGL fixed,184,cross_range_vary_w viewport=off func=ALWAYS ref=0.5,0,0
+OpenGL fixed,185,cross_range_vary_w viewport=off func=LESS ref=0,0,0
+OpenGL fixed,186,cross_range_vary_w viewport=off func=GREATER ref=0,0,0
+OpenGL fixed,187,cross_range_vary_w viewport=off func=LESS ref=0.25,8,0
+OpenGL fixed,188,cross_range_vary_w viewport=off func=GREATER ref=0.25,0,0
+OpenGL fixed,189,cross_range_vary_w viewport=off func=LESS ref=0.5,8,0
+OpenGL fixed,190,cross_range_vary_w viewport=off func=GREATER ref=0.5,0,0
+OpenGL fixed,191,cross_range_vary_w viewport=off func=LESS ref=0.75,8,0
+OpenGL fixed,192,cross_range_vary_w viewport=off func=GREATER ref=0.75,0,0
+OpenGL fixed,193,cross_range_vary_w viewport=off func=LESS ref=1,0,0
+OpenGL fixed,194,cross_range_vary_w viewport=off func=GREATER ref=1,0,0
+Vulkan depth only,0,control_enabled_z025 viewport=on func=LESS ref=0.5,4096,64
+Vulkan depth only,1,control_enabled_z025 viewport=on func=GREATER ref=0.5,0,0
+Vulkan depth only,2,control_enabled_z025 viewport=on func=LESS ref=0.5,0,0
+Vulkan depth only,3,control_enabled_z025 viewport=on func=GREATER ref=0.5,0,0
+Vulkan depth only,4,control_enabled_z025 viewport=on func=LESS ref=0.5,0,0
+Vulkan depth only,5,control_enabled_z025 viewport=on func=GREATER ref=0.5,0,0
+Vulkan depth only,6,control_enabled_z025 viewport=on func=LESS ref=0.5,0,0
+Vulkan depth only,7,control_enabled_z025 viewport=on func=GREATER ref=0.5,0,0
+Vulkan depth only,8,constant_z-0.25_w1 viewport=off func=ALWAYS ref=0.5,0,0
+Vulkan depth only,9,constant_z-0.25_w1 viewport=off func=LESS ref=0,0,0
+Vulkan depth only,10,constant_z-0.25_w1 viewport=off func=GREATER ref=0,0,0
+Vulkan depth only,11,constant_z-0.25_w1 viewport=off func=LESS ref=0.25,0,0
+Vulkan depth only,12,constant_z-0.25_w1 viewport=off func=GREATER ref=0.25,0,0
+Vulkan depth only,13,constant_z-0.25_w1 viewport=off func=LESS ref=0.5,0,0
+Vulkan depth only,14,constant_z-0.25_w1 viewport=off func=GREATER ref=0.5,0,0
+Vulkan depth only,15,constant_z-0.25_w1 viewport=off func=LESS ref=0.75,0,0
+Vulkan depth only,16,constant_z-0.25_w1 viewport=off func=GREATER ref=0.75,0,0
+Vulkan depth only,17,constant_z-0.25_w1 viewport=off func=LESS ref=1,0,0
+Vulkan depth only,18,constant_z-0.25_w1 viewport=off func=GREATER ref=1,0,0
+Vulkan depth only,19,constant_z0.00_w1 viewport=off func=ALWAYS ref=0.5,0,0
+Vulkan depth only,20,constant_z0.00_w1 viewport=off func=LESS ref=0,0,0
+Vulkan depth only,21,constant_z0.00_w1 viewport=off func=GREATER ref=0,0,0
+Vulkan depth only,22,constant_z0.00_w1 viewport=off func=LESS ref=0.25,0,0
+Vulkan depth only,23,constant_z0.00_w1 viewport=off func=GREATER ref=0.25,0,0
+Vulkan depth only,24,constant_z0.00_w1 viewport=off func=LESS ref=0.5,0,0
+Vulkan depth only,25,constant_z0.00_w1 viewport=off func=GREATER ref=0.5,0,0
+Vulkan depth only,26,constant_z0.00_w1 viewport=off func=LESS ref=0.75,0,0
+Vulkan depth only,27,constant_z0.00_w1 viewport=off func=GREATER ref=0.75,0,0
+Vulkan depth only,28,constant_z0.00_w1 viewport=off func=LESS ref=1,0,0
+Vulkan depth only,29,constant_z0.00_w1 viewport=off func=GREATER ref=1,0,0
+Vulkan depth only,30,constant_z0.25_w1 viewport=off func=ALWAYS ref=0.5,0,0
+Vulkan depth only,31,constant_z0.25_w1 viewport=off func=LESS ref=0,0,0
+Vulkan depth only,32,constant_z0.25_w1 viewport=off func=GREATER ref=0,0,0
+Vulkan depth only,33,constant_z0.25_w1 viewport=off func=LESS ref=0.25,0,0
+Vulkan depth only,34,constant_z0.25_w1 viewport=off func=GREATER ref=0.25,0,0
+Vulkan depth only,35,constant_z0.25_w1 viewport=off func=LESS ref=0.5,0,0
+Vulkan depth only,36,constant_z0.25_w1 viewport=off func=GREATER ref=0.5,0,0
+Vulkan depth only,37,constant_z0.25_w1 viewport=off func=LESS ref=0.75,0,0
+Vulkan depth only,38,constant_z0.25_w1 viewport=off func=GREATER ref=0.75,0,0
+Vulkan depth only,39,constant_z0.25_w1 viewport=off func=LESS ref=1,0,0
+Vulkan depth only,40,constant_z0.25_w1 viewport=off func=GREATER ref=1,0,0
+Vulkan depth only,41,constant_z0.50_w1 viewport=off func=ALWAYS ref=0.5,0,0
+Vulkan depth only,42,constant_z0.50_w1 viewport=off func=LESS ref=0,0,0
+Vulkan depth only,43,constant_z0.50_w1 viewport=off func=GREATER ref=0,0,0
+Vulkan depth only,44,constant_z0.50_w1 viewport=off func=LESS ref=0.25,0,0
+Vulkan depth only,45,constant_z0.50_w1 viewport=off func=GREATER ref=0.25,0,0
+Vulkan depth only,46,constant_z0.50_w1 viewport=off func=LESS ref=0.5,0,0
+Vulkan depth only,47,constant_z0.50_w1 viewport=off func=GREATER ref=0.5,0,0
+Vulkan depth only,48,constant_z0.50_w1 viewport=off func=LESS ref=0.75,0,0
+Vulkan depth only,49,constant_z0.50_w1 viewport=off func=GREATER ref=0.75,0,0
+Vulkan depth only,50,constant_z0.50_w1 viewport=off func=LESS ref=1,0,0
+Vulkan depth only,51,constant_z0.50_w1 viewport=off func=GREATER ref=1,0,0
+Vulkan depth only,52,constant_z0.75_w1 viewport=off func=ALWAYS ref=0.5,0,0
+Vulkan depth only,53,constant_z0.75_w1 viewport=off func=LESS ref=0,0,0
+Vulkan depth only,54,constant_z0.75_w1 viewport=off func=GREATER ref=0,0,0
+Vulkan depth only,55,constant_z0.75_w1 viewport=off func=LESS ref=0.25,0,0
+Vulkan depth only,56,constant_z0.75_w1 viewport=off func=GREATER ref=0.25,0,0
+Vulkan depth only,57,constant_z0.75_w1 viewport=off func=LESS ref=0.5,0,0
+Vulkan depth only,58,constant_z0.75_w1 viewport=off func=GREATER ref=0.5,0,0
+Vulkan depth only,59,constant_z0.75_w1 viewport=off func=LESS ref=0.75,0,0
+Vulkan depth only,60,constant_z0.75_w1 viewport=off func=GREATER ref=0.75,0,0
+Vulkan depth only,61,constant_z0.75_w1 viewport=off func=LESS ref=1,0,0
+Vulkan depth only,62,constant_z0.75_w1 viewport=off func=GREATER ref=1,0,0
+Vulkan depth only,63,constant_z1.00_w1 viewport=off func=ALWAYS ref=0.5,0,0
+Vulkan depth only,64,constant_z1.00_w1 viewport=off func=LESS ref=0,0,0
+Vulkan depth only,65,constant_z1.00_w1 viewport=off func=GREATER ref=0,0,0
+Vulkan depth only,66,constant_z1.00_w1 viewport=off func=LESS ref=0.25,0,0
+Vulkan depth only,67,constant_z1.00_w1 viewport=off func=GREATER ref=0.25,0,0
+Vulkan depth only,68,constant_z1.00_w1 viewport=off func=LESS ref=0.5,0,0
+Vulkan depth only,69,constant_z1.00_w1 viewport=off func=GREATER ref=0.5,0,0
+Vulkan depth only,70,constant_z1.00_w1 viewport=off func=LESS ref=0.75,0,0
+Vulkan depth only,71,constant_z1.00_w1 viewport=off func=GREATER ref=0.75,0,0
+Vulkan depth only,72,constant_z1.00_w1 viewport=off func=LESS ref=1,0,0
+Vulkan depth only,73,constant_z1.00_w1 viewport=off func=GREATER ref=1,0,0
+Vulkan depth only,74,constant_z1.25_w1 viewport=off func=ALWAYS ref=0.5,0,0
+Vulkan depth only,75,constant_z1.25_w1 viewport=off func=LESS ref=0,0,0
+Vulkan depth only,76,constant_z1.25_w1 viewport=off func=GREATER ref=0,0,0
+Vulkan depth only,77,constant_z1.25_w1 viewport=off func=LESS ref=0.25,0,0
+Vulkan depth only,78,constant_z1.25_w1 viewport=off func=GREATER ref=0.25,0,0
+Vulkan depth only,79,constant_z1.25_w1 viewport=off func=LESS ref=0.5,0,0
+Vulkan depth only,80,constant_z1.25_w1 viewport=off func=GREATER ref=0.5,0,0
+Vulkan depth only,81,constant_z1.25_w1 viewport=off func=LESS ref=0.75,0,0
+Vulkan depth only,82,constant_z1.25_w1 viewport=off func=GREATER ref=0.75,0,0
+Vulkan depth only,83,constant_z1.25_w1 viewport=off func=LESS ref=1,0,0
+Vulkan depth only,84,constant_z1.25_w1 viewport=off func=GREATER ref=1,0,0
+Vulkan depth only,85,constant_z0.25_w0.50 viewport=off func=ALWAYS ref=0.5,0,0
+Vulkan depth only,86,constant_z0.25_w0.50 viewport=off func=LESS ref=0,0,0
+Vulkan depth only,87,constant_z0.25_w0.50 viewport=off func=GREATER ref=0,0,0
+Vulkan depth only,88,constant_z0.25_w0.50 viewport=off func=LESS ref=0.25,0,0
+Vulkan depth only,89,constant_z0.25_w0.50 viewport=off func=GREATER ref=0.25,0,0
+Vulkan depth only,90,constant_z0.25_w0.50 viewport=off func=LESS ref=0.5,0,0
+Vulkan depth only,91,constant_z0.25_w0.50 viewport=off func=GREATER ref=0.5,0,0
+Vulkan depth only,92,constant_z0.25_w0.50 viewport=off func=LESS ref=0.75,0,0
+Vulkan depth only,93,constant_z0.25_w0.50 viewport=off func=GREATER ref=0.75,0,0
+Vulkan depth only,94,constant_z0.25_w0.50 viewport=off func=LESS ref=1,0,0
+Vulkan depth only,95,constant_z0.25_w0.50 viewport=off func=GREATER ref=1,0,0
+Vulkan depth only,96,constant_z0.75_w0.50 viewport=off func=ALWAYS ref=0.5,0,0
+Vulkan depth only,97,constant_z0.75_w0.50 viewport=off func=LESS ref=0,0,0
+Vulkan depth only,98,constant_z0.75_w0.50 viewport=off func=GREATER ref=0,0,0
+Vulkan depth only,99,constant_z0.75_w0.50 viewport=off func=LESS ref=0.25,0,0
+Vulkan depth only,100,constant_z0.75_w0.50 viewport=off func=GREATER ref=0.25,0,0
+Vulkan depth only,101,constant_z0.75_w0.50 viewport=off func=LESS ref=0.5,0,0
+Vulkan depth only,102,constant_z0.75_w0.50 viewport=off func=GREATER ref=0.5,0,0
+Vulkan depth only,103,constant_z0.75_w0.50 viewport=off func=LESS ref=0.75,0,0
+Vulkan depth only,104,constant_z0.75_w0.50 viewport=off func=GREATER ref=0.75,0,0
+Vulkan depth only,105,constant_z0.75_w0.50 viewport=off func=LESS ref=1,0,0
+Vulkan depth only,106,constant_z0.75_w0.50 viewport=off func=GREATER ref=1,0,0
+Vulkan depth only,107,constant_z0.25_w2.00 viewport=off func=ALWAYS ref=0.5,0,0
+Vulkan depth only,108,constant_z0.25_w2.00 viewport=off func=LESS ref=0,0,0
+Vulkan depth only,109,constant_z0.25_w2.00 viewport=off func=GREATER ref=0,0,0
+Vulkan depth only,110,constant_z0.25_w2.00 viewport=off func=LESS ref=0.25,0,0
+Vulkan depth only,111,constant_z0.25_w2.00 viewport=off func=GREATER ref=0.25,0,0
+Vulkan depth only,112,constant_z0.25_w2.00 viewport=off func=LESS ref=0.5,0,0
+Vulkan depth only,113,constant_z0.25_w2.00 viewport=off func=GREATER ref=0.5,0,0
+Vulkan depth only,114,constant_z0.25_w2.00 viewport=off func=LESS ref=0.75,0,0
+Vulkan depth only,115,constant_z0.25_w2.00 viewport=off func=GREATER ref=0.75,0,0
+Vulkan depth only,116,constant_z0.25_w2.00 viewport=off func=LESS ref=1,0,0
+Vulkan depth only,117,constant_z0.25_w2.00 viewport=off func=GREATER ref=1,0,0
+Vulkan depth only,118,constant_z0.75_w2.00 viewport=off func=ALWAYS ref=0.5,0,0
+Vulkan depth only,119,constant_z0.75_w2.00 viewport=off func=LESS ref=0,0,0
+Vulkan depth only,120,constant_z0.75_w2.00 viewport=off func=GREATER ref=0,0,0
+Vulkan depth only,121,constant_z0.75_w2.00 viewport=off func=LESS ref=0.25,0,0
+Vulkan depth only,122,constant_z0.75_w2.00 viewport=off func=GREATER ref=0.25,0,0
+Vulkan depth only,123,constant_z0.75_w2.00 viewport=off func=LESS ref=0.5,0,0
+Vulkan depth only,124,constant_z0.75_w2.00 viewport=off func=GREATER ref=0.5,0,0
+Vulkan depth only,125,constant_z0.75_w2.00 viewport=off func=LESS ref=0.75,0,0
+Vulkan depth only,126,constant_z0.75_w2.00 viewport=off func=GREATER ref=0.75,0,0
+Vulkan depth only,127,constant_z0.75_w2.00 viewport=off func=LESS ref=1,0,0
+Vulkan depth only,128,constant_z0.75_w2.00 viewport=off func=GREATER ref=1,0,0
+Vulkan depth only,129,constant_z0.25_w4.00 viewport=off func=ALWAYS ref=0.5,0,0
+Vulkan depth only,130,constant_z0.25_w4.00 viewport=off func=LESS ref=0,0,0
+Vulkan depth only,131,constant_z0.25_w4.00 viewport=off func=GREATER ref=0,0,0
+Vulkan depth only,132,constant_z0.25_w4.00 viewport=off func=LESS ref=0.25,0,0
+Vulkan depth only,133,constant_z0.25_w4.00 viewport=off func=GREATER ref=0.25,0,0
+Vulkan depth only,134,constant_z0.25_w4.00 viewport=off func=LESS ref=0.5,0,0
+Vulkan depth only,135,constant_z0.25_w4.00 viewport=off func=GREATER ref=0.5,0,0
+Vulkan depth only,136,constant_z0.25_w4.00 viewport=off func=LESS ref=0.75,0,0
+Vulkan depth only,137,constant_z0.25_w4.00 viewport=off func=GREATER ref=0.75,0,0
+Vulkan depth only,138,constant_z0.25_w4.00 viewport=off func=LESS ref=1,0,0
+Vulkan depth only,139,constant_z0.25_w4.00 viewport=off func=GREATER ref=1,0,0
+Vulkan depth only,140,constant_z0.75_w4.00 viewport=off func=ALWAYS ref=0.5,0,0
+Vulkan depth only,141,constant_z0.75_w4.00 viewport=off func=LESS ref=0,0,0
+Vulkan depth only,142,constant_z0.75_w4.00 viewport=off func=GREATER ref=0,0,0
+Vulkan depth only,143,constant_z0.75_w4.00 viewport=off func=LESS ref=0.25,0,0
+Vulkan depth only,144,constant_z0.75_w4.00 viewport=off func=GREATER ref=0.25,0,0
+Vulkan depth only,145,constant_z0.75_w4.00 viewport=off func=LESS ref=0.5,0,0
+Vulkan depth only,146,constant_z0.75_w4.00 viewport=off func=GREATER ref=0.5,0,0
+Vulkan depth only,147,constant_z0.75_w4.00 viewport=off func=LESS ref=0.75,0,0
+Vulkan depth only,148,constant_z0.75_w4.00 viewport=off func=GREATER ref=0.75,0,0
+Vulkan depth only,149,constant_z0.75_w4.00 viewport=off func=LESS ref=1,0,0
+Vulkan depth only,150,constant_z0.75_w4.00 viewport=off func=GREATER ref=1,0,0
+Vulkan depth only,151,vary_w_constant_z viewport=off func=ALWAYS ref=0.5,608,9
+Vulkan depth only,152,vary_w_constant_z viewport=off func=LESS ref=0,0,0
+Vulkan depth only,153,vary_w_constant_z viewport=off func=GREATER ref=0,608,9
+Vulkan depth only,154,vary_w_constant_z viewport=off func=LESS ref=0.25,0,0
+Vulkan depth only,155,vary_w_constant_z viewport=off func=GREATER ref=0.25,0,0
+Vulkan depth only,156,vary_w_constant_z viewport=off func=LESS ref=0.5,608,9
+Vulkan depth only,157,vary_w_constant_z viewport=off func=GREATER ref=0.5,0,0
+Vulkan depth only,158,vary_w_constant_z viewport=off func=LESS ref=0.75,608,9
+Vulkan depth only,159,vary_w_constant_z viewport=off func=GREATER ref=0.75,0,0
+Vulkan depth only,160,vary_w_constant_z viewport=off func=LESS ref=1,608,9
+Vulkan depth only,161,vary_w_constant_z viewport=off func=GREATER ref=1,0,0
+Vulkan depth only,162,vary_z_and_w viewport=off func=ALWAYS ref=0.5,608,9
+Vulkan depth only,163,vary_z_and_w viewport=off func=LESS ref=0,0,0
+Vulkan depth only,164,vary_z_and_w viewport=off func=GREATER ref=0,608,9
+Vulkan depth only,165,vary_z_and_w viewport=off func=LESS ref=0.25,81,1
+Vulkan depth only,166,vary_z_and_w viewport=off func=GREATER ref=0.25,689,10
+Vulkan depth only,167,vary_z_and_w viewport=off func=LESS ref=0.5,838,15
+Vulkan depth only,168,vary_z_and_w viewport=off func=GREATER ref=0.5,634,10
+Vulkan depth only,169,vary_z_and_w viewport=off func=LESS ref=0.75,650,10
+Vulkan depth only,170,vary_z_and_w viewport=off func=GREATER ref=0.75,170,1
+Vulkan depth only,171,vary_z_and_w viewport=off func=LESS ref=1,608,9
+Vulkan depth only,172,vary_z_and_w viewport=off func=GREATER ref=1,0,0
+Vulkan depth only,173,cross_range_w1 viewport=off func=ALWAYS ref=0.5,0,0
+Vulkan depth only,174,cross_range_w1 viewport=off func=LESS ref=0,0,0
+Vulkan depth only,175,cross_range_w1 viewport=off func=GREATER ref=0,0,0
+Vulkan depth only,176,cross_range_w1 viewport=off func=LESS ref=0.25,8,0
+Vulkan depth only,177,cross_range_w1 viewport=off func=GREATER ref=0.25,0,0
+Vulkan depth only,178,cross_range_w1 viewport=off func=LESS ref=0.5,8,0
+Vulkan depth only,179,cross_range_w1 viewport=off func=GREATER ref=0.5,0,0
+Vulkan depth only,180,cross_range_w1 viewport=off func=LESS ref=0.75,8,0
+Vulkan depth only,181,cross_range_w1 viewport=off func=GREATER ref=0.75,0,0
+Vulkan depth only,182,cross_range_w1 viewport=off func=LESS ref=1,0,0
+Vulkan depth only,183,cross_range_w1 viewport=off func=GREATER ref=1,0,0
+Vulkan depth only,184,cross_range_vary_w viewport=off func=ALWAYS ref=0.5,608,9
+Vulkan depth only,185,cross_range_vary_w viewport=off func=LESS ref=0,0,0
+Vulkan depth only,186,cross_range_vary_w viewport=off func=GREATER ref=0,608,9
+Vulkan depth only,187,cross_range_vary_w viewport=off func=LESS ref=0.25,98,1
+Vulkan depth only,188,cross_range_vary_w viewport=off func=GREATER ref=0.25,688,10
+Vulkan depth only,189,cross_range_vary_w viewport=off func=LESS ref=0.5,428,4
+Vulkan depth only,190,cross_range_vary_w viewport=off func=GREATER ref=0.5,494,7
+Vulkan depth only,191,cross_range_vary_w viewport=off func=LESS ref=0.75,563,7
+Vulkan depth only,192,cross_range_vary_w viewport=off func=GREATER ref=0.75,303,4
+Vulkan depth only,193,cross_range_vary_w viewport=off func=LESS ref=1,582,9
+Vulkan depth only,194,cross_range_vary_w viewport=off func=GREATER ref=1,142,4
+Vulkan fixed,0,control_enabled_z025 viewport=on func=LESS ref=0.5,4096,64
+Vulkan fixed,1,control_enabled_z025 viewport=on func=GREATER ref=0.5,0,0
+Vulkan fixed,2,control_enabled_z025 viewport=on func=LESS ref=0.5,0,0
+Vulkan fixed,3,control_enabled_z025 viewport=on func=GREATER ref=0.5,0,0
+Vulkan fixed,4,control_enabled_z025 viewport=on func=LESS ref=0.5,0,0
+Vulkan fixed,5,control_enabled_z025 viewport=on func=GREATER ref=0.5,0,0
+Vulkan fixed,6,control_enabled_z025 viewport=on func=LESS ref=0.5,0,0
+Vulkan fixed,7,control_enabled_z025 viewport=on func=GREATER ref=0.5,0,0
+Vulkan fixed,8,constant_z-0.25_w1 viewport=off func=ALWAYS ref=0.5,0,0
+Vulkan fixed,9,constant_z-0.25_w1 viewport=off func=LESS ref=0,0,0
+Vulkan fixed,10,constant_z-0.25_w1 viewport=off func=GREATER ref=0,0,0
+Vulkan fixed,11,constant_z-0.25_w1 viewport=off func=LESS ref=0.25,0,0
+Vulkan fixed,12,constant_z-0.25_w1 viewport=off func=GREATER ref=0.25,0,0
+Vulkan fixed,13,constant_z-0.25_w1 viewport=off func=LESS ref=0.5,0,0
+Vulkan fixed,14,constant_z-0.25_w1 viewport=off func=GREATER ref=0.5,0,0
+Vulkan fixed,15,constant_z-0.25_w1 viewport=off func=LESS ref=0.75,0,0
+Vulkan fixed,16,constant_z-0.25_w1 viewport=off func=GREATER ref=0.75,0,0
+Vulkan fixed,17,constant_z-0.25_w1 viewport=off func=LESS ref=1,0,0
+Vulkan fixed,18,constant_z-0.25_w1 viewport=off func=GREATER ref=1,0,0
+Vulkan fixed,19,constant_z0.00_w1 viewport=off func=ALWAYS ref=0.5,0,0
+Vulkan fixed,20,constant_z0.00_w1 viewport=off func=LESS ref=0,0,0
+Vulkan fixed,21,constant_z0.00_w1 viewport=off func=GREATER ref=0,0,0
+Vulkan fixed,22,constant_z0.00_w1 viewport=off func=LESS ref=0.25,0,0
+Vulkan fixed,23,constant_z0.00_w1 viewport=off func=GREATER ref=0.25,0,0
+Vulkan fixed,24,constant_z0.00_w1 viewport=off func=LESS ref=0.5,0,0
+Vulkan fixed,25,constant_z0.00_w1 viewport=off func=GREATER ref=0.5,0,0
+Vulkan fixed,26,constant_z0.00_w1 viewport=off func=LESS ref=0.75,0,0
+Vulkan fixed,27,constant_z0.00_w1 viewport=off func=GREATER ref=0.75,0,0
+Vulkan fixed,28,constant_z0.00_w1 viewport=off func=LESS ref=1,0,0
+Vulkan fixed,29,constant_z0.00_w1 viewport=off func=GREATER ref=1,0,0
+Vulkan fixed,30,constant_z0.25_w1 viewport=off func=ALWAYS ref=0.5,0,0
+Vulkan fixed,31,constant_z0.25_w1 viewport=off func=LESS ref=0,0,0
+Vulkan fixed,32,constant_z0.25_w1 viewport=off func=GREATER ref=0,0,0
+Vulkan fixed,33,constant_z0.25_w1 viewport=off func=LESS ref=0.25,0,0
+Vulkan fixed,34,constant_z0.25_w1 viewport=off func=GREATER ref=0.25,0,0
+Vulkan fixed,35,constant_z0.25_w1 viewport=off func=LESS ref=0.5,0,0
+Vulkan fixed,36,constant_z0.25_w1 viewport=off func=GREATER ref=0.5,0,0
+Vulkan fixed,37,constant_z0.25_w1 viewport=off func=LESS ref=0.75,0,0
+Vulkan fixed,38,constant_z0.25_w1 viewport=off func=GREATER ref=0.75,0,0
+Vulkan fixed,39,constant_z0.25_w1 viewport=off func=LESS ref=1,0,0
+Vulkan fixed,40,constant_z0.25_w1 viewport=off func=GREATER ref=1,0,0
+Vulkan fixed,41,constant_z0.50_w1 viewport=off func=ALWAYS ref=0.5,0,0
+Vulkan fixed,42,constant_z0.50_w1 viewport=off func=LESS ref=0,0,0
+Vulkan fixed,43,constant_z0.50_w1 viewport=off func=GREATER ref=0,0,0
+Vulkan fixed,44,constant_z0.50_w1 viewport=off func=LESS ref=0.25,0,0
+Vulkan fixed,45,constant_z0.50_w1 viewport=off func=GREATER ref=0.25,0,0
+Vulkan fixed,46,constant_z0.50_w1 viewport=off func=LESS ref=0.5,0,0
+Vulkan fixed,47,constant_z0.50_w1 viewport=off func=GREATER ref=0.5,0,0
+Vulkan fixed,48,constant_z0.50_w1 viewport=off func=LESS ref=0.75,0,0
+Vulkan fixed,49,constant_z0.50_w1 viewport=off func=GREATER ref=0.75,0,0
+Vulkan fixed,50,constant_z0.50_w1 viewport=off func=LESS ref=1,0,0
+Vulkan fixed,51,constant_z0.50_w1 viewport=off func=GREATER ref=1,0,0
+Vulkan fixed,52,constant_z0.75_w1 viewport=off func=ALWAYS ref=0.5,0,0
+Vulkan fixed,53,constant_z0.75_w1 viewport=off func=LESS ref=0,0,0
+Vulkan fixed,54,constant_z0.75_w1 viewport=off func=GREATER ref=0,0,0
+Vulkan fixed,55,constant_z0.75_w1 viewport=off func=LESS ref=0.25,0,0
+Vulkan fixed,56,constant_z0.75_w1 viewport=off func=GREATER ref=0.25,0,0
+Vulkan fixed,57,constant_z0.75_w1 viewport=off func=LESS ref=0.5,0,0
+Vulkan fixed,58,constant_z0.75_w1 viewport=off func=GREATER ref=0.5,0,0
+Vulkan fixed,59,constant_z0.75_w1 viewport=off func=LESS ref=0.75,0,0
+Vulkan fixed,60,constant_z0.75_w1 viewport=off func=GREATER ref=0.75,0,0
+Vulkan fixed,61,constant_z0.75_w1 viewport=off func=LESS ref=1,0,0
+Vulkan fixed,62,constant_z0.75_w1 viewport=off func=GREATER ref=1,0,0
+Vulkan fixed,63,constant_z1.00_w1 viewport=off func=ALWAYS ref=0.5,0,0
+Vulkan fixed,64,constant_z1.00_w1 viewport=off func=LESS ref=0,0,0
+Vulkan fixed,65,constant_z1.00_w1 viewport=off func=GREATER ref=0,0,0
+Vulkan fixed,66,constant_z1.00_w1 viewport=off func=LESS ref=0.25,0,0
+Vulkan fixed,67,constant_z1.00_w1 viewport=off func=GREATER ref=0.25,0,0
+Vulkan fixed,68,constant_z1.00_w1 viewport=off func=LESS ref=0.5,0,0
+Vulkan fixed,69,constant_z1.00_w1 viewport=off func=GREATER ref=0.5,0,0
+Vulkan fixed,70,constant_z1.00_w1 viewport=off func=LESS ref=0.75,0,0
+Vulkan fixed,71,constant_z1.00_w1 viewport=off func=GREATER ref=0.75,0,0
+Vulkan fixed,72,constant_z1.00_w1 viewport=off func=LESS ref=1,0,0
+Vulkan fixed,73,constant_z1.00_w1 viewport=off func=GREATER ref=1,0,0
+Vulkan fixed,74,constant_z1.25_w1 viewport=off func=ALWAYS ref=0.5,0,0
+Vulkan fixed,75,constant_z1.25_w1 viewport=off func=LESS ref=0,0,0
+Vulkan fixed,76,constant_z1.25_w1 viewport=off func=GREATER ref=0,0,0
+Vulkan fixed,77,constant_z1.25_w1 viewport=off func=LESS ref=0.25,0,0
+Vulkan fixed,78,constant_z1.25_w1 viewport=off func=GREATER ref=0.25,0,0
+Vulkan fixed,79,constant_z1.25_w1 viewport=off func=LESS ref=0.5,0,0
+Vulkan fixed,80,constant_z1.25_w1 viewport=off func=GREATER ref=0.5,0,0
+Vulkan fixed,81,constant_z1.25_w1 viewport=off func=LESS ref=0.75,0,0
+Vulkan fixed,82,constant_z1.25_w1 viewport=off func=GREATER ref=0.75,0,0
+Vulkan fixed,83,constant_z1.25_w1 viewport=off func=LESS ref=1,0,0
+Vulkan fixed,84,constant_z1.25_w1 viewport=off func=GREATER ref=1,0,0
+Vulkan fixed,85,constant_z0.25_w0.50 viewport=off func=ALWAYS ref=0.5,0,0
+Vulkan fixed,86,constant_z0.25_w0.50 viewport=off func=LESS ref=0,0,0
+Vulkan fixed,87,constant_z0.25_w0.50 viewport=off func=GREATER ref=0,0,0
+Vulkan fixed,88,constant_z0.25_w0.50 viewport=off func=LESS ref=0.25,0,0
+Vulkan fixed,89,constant_z0.25_w0.50 viewport=off func=GREATER ref=0.25,0,0
+Vulkan fixed,90,constant_z0.25_w0.50 viewport=off func=LESS ref=0.5,0,0
+Vulkan fixed,91,constant_z0.25_w0.50 viewport=off func=GREATER ref=0.5,0,0
+Vulkan fixed,92,constant_z0.25_w0.50 viewport=off func=LESS ref=0.75,0,0
+Vulkan fixed,93,constant_z0.25_w0.50 viewport=off func=GREATER ref=0.75,0,0
+Vulkan fixed,94,constant_z0.25_w0.50 viewport=off func=LESS ref=1,0,0
+Vulkan fixed,95,constant_z0.25_w0.50 viewport=off func=GREATER ref=1,0,0
+Vulkan fixed,96,constant_z0.75_w0.50 viewport=off func=ALWAYS ref=0.5,0,0
+Vulkan fixed,97,constant_z0.75_w0.50 viewport=off func=LESS ref=0,0,0
+Vulkan fixed,98,constant_z0.75_w0.50 viewport=off func=GREATER ref=0,0,0
+Vulkan fixed,99,constant_z0.75_w0.50 viewport=off func=LESS ref=0.25,0,0
+Vulkan fixed,100,constant_z0.75_w0.50 viewport=off func=GREATER ref=0.25,0,0
+Vulkan fixed,101,constant_z0.75_w0.50 viewport=off func=LESS ref=0.5,0,0
+Vulkan fixed,102,constant_z0.75_w0.50 viewport=off func=GREATER ref=0.5,0,0
+Vulkan fixed,103,constant_z0.75_w0.50 viewport=off func=LESS ref=0.75,0,0
+Vulkan fixed,104,constant_z0.75_w0.50 viewport=off func=GREATER ref=0.75,0,0
+Vulkan fixed,105,constant_z0.75_w0.50 viewport=off func=LESS ref=1,0,0
+Vulkan fixed,106,constant_z0.75_w0.50 viewport=off func=GREATER ref=1,0,0
+Vulkan fixed,107,constant_z0.25_w2.00 viewport=off func=ALWAYS ref=0.5,0,0
+Vulkan fixed,108,constant_z0.25_w2.00 viewport=off func=LESS ref=0,0,0
+Vulkan fixed,109,constant_z0.25_w2.00 viewport=off func=GREATER ref=0,0,0
+Vulkan fixed,110,constant_z0.25_w2.00 viewport=off func=LESS ref=0.25,0,0
+Vulkan fixed,111,constant_z0.25_w2.00 viewport=off func=GREATER ref=0.25,0,0
+Vulkan fixed,112,constant_z0.25_w2.00 viewport=off func=LESS ref=0.5,0,0
+Vulkan fixed,113,constant_z0.25_w2.00 viewport=off func=GREATER ref=0.5,0,0
+Vulkan fixed,114,constant_z0.25_w2.00 viewport=off func=LESS ref=0.75,0,0
+Vulkan fixed,115,constant_z0.25_w2.00 viewport=off func=GREATER ref=0.75,0,0
+Vulkan fixed,116,constant_z0.25_w2.00 viewport=off func=LESS ref=1,0,0
+Vulkan fixed,117,constant_z0.25_w2.00 viewport=off func=GREATER ref=1,0,0
+Vulkan fixed,118,constant_z0.75_w2.00 viewport=off func=ALWAYS ref=0.5,0,0
+Vulkan fixed,119,constant_z0.75_w2.00 viewport=off func=LESS ref=0,0,0
+Vulkan fixed,120,constant_z0.75_w2.00 viewport=off func=GREATER ref=0,0,0
+Vulkan fixed,121,constant_z0.75_w2.00 viewport=off func=LESS ref=0.25,0,0
+Vulkan fixed,122,constant_z0.75_w2.00 viewport=off func=GREATER ref=0.25,0,0
+Vulkan fixed,123,constant_z0.75_w2.00 viewport=off func=LESS ref=0.5,0,0
+Vulkan fixed,124,constant_z0.75_w2.00 viewport=off func=GREATER ref=0.5,0,0
+Vulkan fixed,125,constant_z0.75_w2.00 viewport=off func=LESS ref=0.75,0,0
+Vulkan fixed,126,constant_z0.75_w2.00 viewport=off func=GREATER ref=0.75,0,0
+Vulkan fixed,127,constant_z0.75_w2.00 viewport=off func=LESS ref=1,0,0
+Vulkan fixed,128,constant_z0.75_w2.00 viewport=off func=GREATER ref=1,0,0
+Vulkan fixed,129,constant_z0.25_w4.00 viewport=off func=ALWAYS ref=0.5,0,0
+Vulkan fixed,130,constant_z0.25_w4.00 viewport=off func=LESS ref=0,0,0
+Vulkan fixed,131,constant_z0.25_w4.00 viewport=off func=GREATER ref=0,0,0
+Vulkan fixed,132,constant_z0.25_w4.00 viewport=off func=LESS ref=0.25,0,0
+Vulkan fixed,133,constant_z0.25_w4.00 viewport=off func=GREATER ref=0.25,0,0
+Vulkan fixed,134,constant_z0.25_w4.00 viewport=off func=LESS ref=0.5,0,0
+Vulkan fixed,135,constant_z0.25_w4.00 viewport=off func=GREATER ref=0.5,0,0
+Vulkan fixed,136,constant_z0.25_w4.00 viewport=off func=LESS ref=0.75,0,0
+Vulkan fixed,137,constant_z0.25_w4.00 viewport=off func=GREATER ref=0.75,0,0
+Vulkan fixed,138,constant_z0.25_w4.00 viewport=off func=LESS ref=1,0,0
+Vulkan fixed,139,constant_z0.25_w4.00 viewport=off func=GREATER ref=1,0,0
+Vulkan fixed,140,constant_z0.75_w4.00 viewport=off func=ALWAYS ref=0.5,0,0
+Vulkan fixed,141,constant_z0.75_w4.00 viewport=off func=LESS ref=0,0,0
+Vulkan fixed,142,constant_z0.75_w4.00 viewport=off func=GREATER ref=0,0,0
+Vulkan fixed,143,constant_z0.75_w4.00 viewport=off func=LESS ref=0.25,0,0
+Vulkan fixed,144,constant_z0.75_w4.00 viewport=off func=GREATER ref=0.25,0,0
+Vulkan fixed,145,constant_z0.75_w4.00 viewport=off func=LESS ref=0.5,0,0
+Vulkan fixed,146,constant_z0.75_w4.00 viewport=off func=GREATER ref=0.5,0,0
+Vulkan fixed,147,constant_z0.75_w4.00 viewport=off func=LESS ref=0.75,0,0
+Vulkan fixed,148,constant_z0.75_w4.00 viewport=off func=GREATER ref=0.75,0,0
+Vulkan fixed,149,constant_z0.75_w4.00 viewport=off func=LESS ref=1,0,0
+Vulkan fixed,150,constant_z0.75_w4.00 viewport=off func=GREATER ref=1,0,0
+Vulkan fixed,151,vary_w_constant_z viewport=off func=ALWAYS ref=0.5,0,0
+Vulkan fixed,152,vary_w_constant_z viewport=off func=LESS ref=0,0,0
+Vulkan fixed,153,vary_w_constant_z viewport=off func=GREATER ref=0,0,0
+Vulkan fixed,154,vary_w_constant_z viewport=off func=LESS ref=0.25,0,0
+Vulkan fixed,155,vary_w_constant_z viewport=off func=GREATER ref=0.25,0,0
+Vulkan fixed,156,vary_w_constant_z viewport=off func=LESS ref=0.5,0,0
+Vulkan fixed,157,vary_w_constant_z viewport=off func=GREATER ref=0.5,0,0
+Vulkan fixed,158,vary_w_constant_z viewport=off func=LESS ref=0.75,0,0
+Vulkan fixed,159,vary_w_constant_z viewport=off func=GREATER ref=0.75,0,0
+Vulkan fixed,160,vary_w_constant_z viewport=off func=LESS ref=1,0,0
+Vulkan fixed,161,vary_w_constant_z viewport=off func=GREATER ref=1,0,0
+Vulkan fixed,162,vary_z_and_w viewport=off func=ALWAYS ref=0.5,0,0
+Vulkan fixed,163,vary_z_and_w viewport=off func=LESS ref=0,0,0
+Vulkan fixed,164,vary_z_and_w viewport=off func=GREATER ref=0,0,0
+Vulkan fixed,165,vary_z_and_w viewport=off func=LESS ref=0.25,0,0
+Vulkan fixed,166,vary_z_and_w viewport=off func=GREATER ref=0.25,0,0
+Vulkan fixed,167,vary_z_and_w viewport=off func=LESS ref=0.5,0,0
+Vulkan fixed,168,vary_z_and_w viewport=off func=GREATER ref=0.5,0,0
+Vulkan fixed,169,vary_z_and_w viewport=off func=LESS ref=0.75,0,0
+Vulkan fixed,170,vary_z_and_w viewport=off func=GREATER ref=0.75,0,0
+Vulkan fixed,171,vary_z_and_w viewport=off func=LESS ref=1,0,0
+Vulkan fixed,172,vary_z_and_w viewport=off func=GREATER ref=1,0,0
+Vulkan fixed,173,cross_range_w1 viewport=off func=ALWAYS ref=0.5,0,0
+Vulkan fixed,174,cross_range_w1 viewport=off func=LESS ref=0,0,0
+Vulkan fixed,175,cross_range_w1 viewport=off func=GREATER ref=0,0,0
+Vulkan fixed,176,cross_range_w1 viewport=off func=LESS ref=0.25,8,0
+Vulkan fixed,177,cross_range_w1 viewport=off func=GREATER ref=0.25,0,0
+Vulkan fixed,178,cross_range_w1 viewport=off func=LESS ref=0.5,8,0
+Vulkan fixed,179,cross_range_w1 viewport=off func=GREATER ref=0.5,0,0
+Vulkan fixed,180,cross_range_w1 viewport=off func=LESS ref=0.75,8,0
+Vulkan fixed,181,cross_range_w1 viewport=off func=GREATER ref=0.75,0,0
+Vulkan fixed,182,cross_range_w1 viewport=off func=LESS ref=1,0,0
+Vulkan fixed,183,cross_range_w1 viewport=off func=GREATER ref=1,0,0
+Vulkan fixed,184,cross_range_vary_w viewport=off func=ALWAYS ref=0.5,0,0
+Vulkan fixed,185,cross_range_vary_w viewport=off func=LESS ref=0,0,0
+Vulkan fixed,186,cross_range_vary_w viewport=off func=GREATER ref=0,0,0
+Vulkan fixed,187,cross_range_vary_w viewport=off func=LESS ref=0.25,8,0
+Vulkan fixed,188,cross_range_vary_w viewport=off func=GREATER ref=0.25,0,0
+Vulkan fixed,189,cross_range_vary_w viewport=off func=LESS ref=0.5,8,0
+Vulkan fixed,190,cross_range_vary_w viewport=off func=GREATER ref=0.5,0,0
+Vulkan fixed,191,cross_range_vary_w viewport=off func=LESS ref=0.75,8,0
+Vulkan fixed,192,cross_range_vary_w viewport=off func=GREATER ref=0.75,0,0
+Vulkan fixed,193,cross_range_vary_w viewport=off func=LESS ref=1,0,0
+Vulkan fixed,194,cross_range_vary_w viewport=off func=GREATER ref=1,0,0

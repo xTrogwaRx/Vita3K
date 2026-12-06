@@ -1,0 +1,42 @@
+{
+  "PS Vita 1000": {
+    "device": "PS Vita 1000 (Fat/OLED)",
+    "reported_firmware": "3.74"
+  },
+  "OpenGL depth only": {
+    "backend": "OpenGL",
+    "binary_sha256": "b536b0ba574bdcfebe2ea8db49dd6286e9ed9a2ef07bb6b552e3d59de9c19665",
+    "vpk_sha256": "ef22585112ea9fcadc253ab54368805f75da732c860323d504d8884c61fc0917",
+    "started_utc": "2026-12-04T23:33:56.291457+00:00",
+    "expected_cases": 195,
+    "implementation": "OpenGL NV floating depth + noperspective gl_FragDepth replacement; separate cached variants; early-test interlock draws retain normalized fallback",
+    "device": "NVIDIA GeForce RTX 3060/PCIe/SSE2",
+    "completed": true
+  },
+  "OpenGL fixed": {
+    "backend": "OpenGL",
+    "binary_sha256": "d6ae17f953e8795f6d0bb35af84ca66f23ef7df7fe3ce28bb92aa932e17ad8dd",
+    "vpk_sha256": "ef22585112ea9fcadc253ab54368805f75da732c860323d504d8884c61fc0917",
+    "started_utc": "2026-12-05T00:02:51.105028+00:00",
+    "expected_cases": 195,
+    "implementation": "Validated unnormalized-depth baseline plus separate viewport candidate: combined",
+    "device": "NVIDIA GeForce RTX 3060/PCIe/SSE2",
+    "completed": true
+  },
+  "Vulkan depth only": {
+    "device": "NVIDIA GeForce RTX 3060",
+    "driver": "595.99.02",
+    "binary_sha256": "94a229c338351229de4b5c443160a57b38b097e9306fb215a243a5ff12d45974",
+    "cases": 195
+  },
+  "Vulkan fixed": {
+    "backend": "Vulkan",
+    "binary_sha256": "d6ae17f953e8795f6d0bb35af84ca66f23ef7df7fe3ce28bb92aa932e17ad8dd",
+    "vpk_sha256": "ef22585112ea9fcadc253ab54368805f75da732c860323d504d8884c61fc0917",
+    "started_utc": "2026-12-05T00:03:01.940821+00:00",
+    "expected_cases": 195,
+    "implementation": "Validated unnormalized-depth baseline plus separate viewport candidate: combined",
+    "device": "NVIDIA GeForce RTX 3060",
+    "completed": true
+  }
+}
